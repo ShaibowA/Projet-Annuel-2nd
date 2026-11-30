@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="header-prestataire"></div>
+    
+    <main class="dashboard-container">
+        <div class="page-header">
+            <h1>Mon profil</h1>
+        </div>
+
+        <section class="profil-section">
+            <div class="profil-grid">
+                <aside class="profil-sidebar">
+                    <div class="profil-avatar">
+                        <div class="avatar-cercle">
+                            <span class="avatar-initiales">??</span>
+                        </div>
+                    </div>
+
+                    <div class="profil-info-rapide">
+                        <p><i class="fas fa-envelope"></i> Non renseigné</p>
+                        <p><i class="fas fa-phone"></i> Non renseigné</p>
+                        <p><i class="fas fa-building"></i> Non renseigné</p>
+                    </div>
+                </aside>
+
+                <div class="profil-contenu">
+                    <form class="formulaire-profil">
+                        <h2>Informations personnelles</h2>
+                        
+                        <div class="form-row">
+                            <div class="champ">
+                                <label for="nom">Nom *</label>
+                                <input type="text" id="nom" name="nom" required>
+                            </div>
+                            
+                            <div class="champ">
+                                <label for="prenom">Prénom *</label>
+                                <input type="text" id="prenom" name="prenom" required>
+                            </div>
+                        </div>
+
+                        <div class="champ">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="champ">
+                            <label for="telephone">Téléphone *</label>
+                            <input type="tel" id="telephone" name="telephone" required>
+                        </div>
+
+                        <div class="champ">
+                            <label for="adresse">Adresse *</label>
+                            <input type="text" id="adresse" name="adresse" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="champ">
+                                <label for="ville">Ville *</label>
+                                <input type="text" id="ville" name="ville" required>
+                            </div>
+                            
+                            <div class="champ">
+                                <label for="code-postal">Code postal *</label>
+                                <input type="text" id="code-postal" name="code_postal" required>
+                            </div>
+                        </div>
+
+                        <h2>Informations entreprise</h2>
+
+                        <div class="champ">
+                            <label for="entreprise">Nom de l'entreprise *</label>
+                            <input type="text" id="entreprise" name="entreprise" required>
+                        </div>
+
+                        <div class="champ">
+                            <label for="siret">Numéro SIRET *</label>
+                            <input type="text" id="siret" name="siret" required>
+                        </div>
+
+                        <div class="champ">
+                            <label for="type-service">Type de service *</label>
+                            <select id="type-service" name="type_service" required>
+                                <option value="">-- Choisir un service --</option>
+                                <option value="aide-domicile">Aide à domicile</option>
+                                <option value="soins">Soins médicaux</option>
+                                <option value="bricolage">Bricolage</option>
+                                <option value="jardinage">Jardinage</option>
+                                <option value="coiffure">Coiffure</option>
+                                <option value="transport">Transport</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="champ">
+                            <label for="description">Description de vos services</label>
+                            <textarea id="description" name="description" rows="5"></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-save"></i> Enregistrer les modifications
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-abonnement-prestataire-profil">
+            <div class="carte-abonnement-prestataire-profil">
+                <div class="carte-header-abonnement-prestataire">
+                    <h2><i class="fas fa-crown"></i> Mon abonnement</h2>
+                </div>
+                <div class="carte-body-abonnement-prestataire" id="abonnement-profil-info">
+                    <div class="message-chargement-prestataire">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Chargement...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/includes.js"></script>
+    <script src="js/verification-abonnement.js"></script>
+    <script src="js/profil.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Panier - SilverHappy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/senior.css">
+
+</head>
+<body>
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard layout-colonne">
+        
+        <div class="carte-blanche">
+            <h1 class="titre-page" data-i18n="cart.title">Mon Panier</h1>
+            <p class="sous-titre" data-i18n="cart.subtitle">Vérifiez vos articles avant de finaliser votre commande SilverHappy.</p>
+        </div>
+
+        <div class="carte-blanche">
+            
+            <div id="panier-vide" style="display:none; text-align:center; padding:50px 20px;">
+                <i class="fas fa-shopping-cart" style="font-size:60px; color:#dee2e6; margin-bottom:20px;"></i>
+                <h2 style="color:#495057; margin-top:0;" data-i18n="cart.empty.title">Votre panier est vide</h2>
+                <p style="color:#6c757d; margin-bottom: 30px;" data-i18n="cart.empty.message">Découvrez nos services et produits dans la boutique.</p>
+                <a href="boutique.html" class="btn-principal">
+                    <span data-i18n="cart.empty.button">Continuer mes achats</span>
+                </a>
+            </div>
+
+            <div id="panier-contenu">
+                
+                <div style="overflow-x: auto; margin-bottom: 40px;">
+                    <table class="table-panier">
+                        <thead>
+                            <tr>
+                                <th data-i18n="cart.table.product">Produit</th>
+                                <th data-i18n="cart.table.unitPrice">Prix unitaire</th>
+                                <th data-i18n="cart.table.quantity">Quantité</th>
+                                <th data-i18n="cart.table.total">Total</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="liste-panier">
+                            </tbody>
+                    </table>
+                </div>
+
+                <div style="display:flex; flex-wrap: wrap; justify-content:space-between; align-items:flex-start; gap: 30px; padding-top: 20px; border-top: 1px solid #eee;">
+
+                    <a href="boutique.html" class="btn-secondaire">
+                        <i class="fas fa-arrow-left"></i> <span data-i18n="cart.backToShop">Retour à la boutique</span>
+                    </a>
+
+                    <div class="resume-commande">
+                        <h3 style="margin-top: 0; color: #495057; border-bottom: 1px solid #dee2e6; padding-bottom: 15px; margin-bottom: 20px;" data-i18n="cart.summary.title">
+                            Total de la commande
+                        </h3>
+
+                        <div style="display: flex; justify-content: space-between; font-size: 26px; font-weight: bold; color: #1976D2; margin-bottom: 25px;">
+                            <span data-i18n="cart.summary.totalTTC">Total TTC :</span>
+                            <span><span id="total-panier">0.00</span> €</span>
+                        </div>
+
+                        <button onclick="procederPaiement()" class="btn-principal" style="width: 100%;">
+                            <i class="fas fa-credit-card"></i> <span data-i18n="cart.summary.checkout">Procéder au paiement</span>
+                        </button>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/panier.js"></script>
+</body>
+</html>

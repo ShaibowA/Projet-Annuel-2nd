@@ -1,0 +1,2 @@
+ALTER TABLE facture_fournisseur ADD COLUMN IF NOT EXISTS pdf_url VARCHAR(255);
+ALTER TABLE facture_client ADD COLUMN IF NOT EXISTS pdf_url VARCHAR(255);

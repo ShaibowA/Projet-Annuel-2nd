@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des devis - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="header-prestataire"></div>
+
+    <main class="dashboard-container">
+        <div class="page-header">
+            <h1>Gestion des devis</h1>
+        </div>
+
+        <section class="section-reservations">
+            <h2>Nouvelles demandes de réservation</h2>
+            <div id="liste-reservations" class="liste-reservations">
+                <div class="message-vide">
+                    <i class="fas fa-inbox" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                    <p>Aucune nouvelle demande</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-form-devis" class="formulaire-section" style="display: none;">
+            <h2>Créer un devis</h2>
+            <form id="form-devis" class="formulaire-devis">
+                <input type="hidden" id="reservation-id" name="reservation_id">
+
+                <div class="champ">
+                    <label for="reservation-info">Réservation sélectionnée</label>
+                    <input type="text" id="reservation-info" readonly>
+                </div>
+
+                <div class="champ">
+                    <label for="montant">Montant (€) *</label>
+                    <input type="number" id="montant" name="montant" step="0.01" min="0" required>
+                </div>
+
+                <div class="champ">
+                    <label for="description">Description du devis *</label>
+                    <textarea id="description" name="description" rows="5" required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="annulerDevis()">
+                        <i class="fas fa-times"></i> Annuler
+                    </button>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Envoyer le devis
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="section-devis">
+            <h2>Mes devis envoyés</h2>
+            <div class="filtres-devis">
+                <button class="filtre-btn active" data-statut="tous">Tous</button>
+                <button class="filtre-btn" data-statut="en_attente">En attente</button>
+                <button class="filtre-btn" data-statut="accepte">Acceptés</button>
+                <button class="filtre-btn" data-statut="refuse">Refusés</button>
+                <button class="filtre-btn" data-statut="annule">Annulés</button>
+            </div>
+            <div id="liste-devis" class="liste-devis">
+                <div class="message-vide">
+                    <i class="fas fa-file-invoice" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                    <p>Aucun devis envoyé</p>
+                </div>
+            </div>
+        </section>
+
+        <div id="modal-modifier" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="modal-close" onclick="fermerModalModifier()">&times;</span>
+                <h2>Modifier le devis</h2>
+                <form id="form-modifier-devis">
+                    <input type="hidden" id="modifier-devis-id">
+
+                    <div class="champ">
+                        <label for="modifier-montant">Montant (€) *</label>
+                        <input type="number" id="modifier-montant" step="0.01" min="0" required>
+                    </div>
+
+                    <div class="champ">
+                        <label for="modifier-description">Description *</label>
+                        <textarea id="modifier-description" rows="5" required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-secondary" onclick="fermerModalModifier()">Annuler</button>
+                        <button type="submit" class="btn-primary">Enregistrer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/includes.js"></script>
+    <script src="js/devis.js"></script>
+</body>
+</html>

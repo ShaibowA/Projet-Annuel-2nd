@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Factures - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="header-prestataire"></div>
+
+    <main class="dashboard-container">
+      <div class="page-header">
+        <h1>Historique des facturations</h1>
+      </div>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icone"><i class="fas fa-euro-sign"></i></div>
+          <div class="stat-contenu">
+            <h3>0 €</h3>
+            <p>Ce mois</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icone"><i class="fas fa-chart-line"></i></div>
+          <div class="stat-contenu">
+            <h3>0 €</h3>
+            <p>Cette année</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icone"><i class="fas fa-file-invoice"></i></div>
+          <div class="stat-contenu">
+            <h3>0</h3>
+            <p>Factures emises</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icone"><i class="fas fa-clock"></i></div>
+          <div class="stat-contenu">
+            <h3>0</h3>
+            <p>En attente de paiement</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="onglets-interventions">
+        <div class="onglets-header">
+          <button class="onglet active" data-onglet="prestations">
+            <i class="fas fa-briefcase"></i> Factures Prestations
+          </button>
+          <button class="onglet" data-onglet="abonnements">
+            <i class="fas fa-credit-card"></i> Factures Abonnements
+          </button>
+        </div>
+
+        <div class="onglet-contenu active" id="prestations">
+          <section class="filtres-factures">
+            <div class="filtre-groupe">
+              <label for="filtre-statut">Statut</label>
+              <select id="filtre-statut" class="filtre-select">
+                <option value="tous">Tous les statuts</option>
+                <option value="impaye">Impayées</option>
+                <option value="paye">Payées</option>
+              </select>
+            </div>
+          </section>
+
+          <section class="liste-factures">
+            <div class="message-vide">
+              <i
+                class="fas fa-file-invoice"
+                style="font-size: 48px; color: #ccc; margin-bottom: 16px"
+              ></i>
+              <p>Aucune facture pour le moment</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="onglet-contenu" id="abonnements">
+          <section class="liste-factures-abonnement">
+            <div class="message-vide">
+              <i
+                class="fas fa-credit-card"
+                style="font-size: 48px; color: #ccc; margin-bottom: 16px"
+              ></i>
+              <p>Aucune facture d'abonnement pour le moment</p>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/includes.js"></script>
+    <script src="js/verification-abonnement.js"></script>
+    <script src="js/factures.js"></script>
+  </body>
+</html>

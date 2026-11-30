@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SilverHappy - Header </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="top-bar">
+            <div class="logo">
+                <div class="logo-img">
+                    <img src="../assets/img/logo.png" alt="Logo Silver Happy">
+                </div>
+                <span class="logo-text">SilverHappy</span>
+            </div>
+
+            <div class="header-controls">
+      <div class="loupe-container">
+          <button class="loupe-btn" data-size="petit">A-</button>
+          <button class="loupe-btn active" data-size="normal">A</button>
+          <button class="loupe-btn" data-size="grand">A+</button>
+      </div>
+      <div class="loupe-container">
+          <button class="lang-btn active" data-lang="fr">🇫🇷 FR</button>
+          <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+      </div>
+      <a href="profil.html" class="user-info" style="text-decoration: none; color: inherit;">
+          <div class="user-avatar-small" id="user-initials">--</div>
+          <span id="user-name" data-i18n="header.myAccount">Mon compte</span>
+      </a>
+      <a href="../login.html" class="logout-btn" id="logout-btn">
+          <i class="fas fa-sign-out-alt"></i> <span data-i18n="header.logout">Déconnexion</span>
+      </a>
+  </div>
+        </div>
+
+        <nav class="nav-bar">
+            <ul class="nav-menu">
+                <a href="index.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.mySpace">Espace</li>
+                </a>
+                <a href="reservations.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.myReservations">Réservations</li>
+                </a>
+                <a href="mes-devis.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.myQuotes">Mes Devis</li>
+                </a>
+                <a href="mes-factures.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.myInvoices">Mes Factures</li>
+                </a>
+                <a href="evenements.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.events">Événements</li>
+                </a>
+                <a href="mon-planning.html" class="nav-link">
+                    <li class="nav-item">Calendrier</li>
+                </a>
+                <a href="reserver.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.book">Réserver</li>
+                </a>
+                <a href="boutique.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.shop">Boutique</li>
+                </a>
+                <a href="conseil.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.advice">Conseils</li>
+                </a>
+                <a href="commandes.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.orders">Commandes</li>
+                </a>
+                <a href="panier.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.cart">Panier</li>
+                </a>
+                <a href="contact.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.contact">Contact</li>
+                </a>
+                <a href="profil.html" class="nav-link">
+                    <li class="nav-item" data-i18n="navigation.profile">Profil</li>
+                </a>
+            </ul>
+
+        </nav>
+    </header>
+
+</body>
+
+</html>

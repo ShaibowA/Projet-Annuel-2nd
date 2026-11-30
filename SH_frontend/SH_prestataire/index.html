@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="header-prestataire"></div>
+    
+    <main class="dashboard-container">
+        <div class="dashboard-header">
+            <h1>Tableau de bord</h1>
+            <p class="date-actuelle">Samedi 8 Mars 2026</p>
+        </div>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icone"><i class="fas fa-calendar-alt"></i></div>
+                <div class="stat-contenu">
+                    <h3>0</h3>
+                    <p>Interventions à venir</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icone"><i class="fas fa-check-circle"></i></div>
+                <div class="stat-contenu">
+                    <h3>0</h3>
+                    <p>Interventions terminées</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icone"><i class="fas fa-star"></i></div>
+                <div class="stat-contenu">
+                    <h3 id="note-moyenne">0 / 5</h3>
+                    <p>Note moyenne</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icone"><i class="fas fa-euro-sign"></i></div>
+                <div class="stat-contenu">
+                    <h3>0 €</h3>
+                    <p>Chiffre d'affaires ce mois</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Prochaines interventions</h2>
+                    <a href="interventions.html" class="btn-link">Voir tout</a>
+                </div>
+                <div class="message-vide" id="container-prochaines">
+                    <p>Aucune intervention à venir</p>
+                </div>
+            </section>
+
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Prestations actives</h2>
+                    <a href="prestations.html" class="btn-link">Gérer</a>
+                </div>
+                <div class="message-vide" id="container-prestations-dash">
+                    <p>Aucune prestation pour le moment</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="dashboard-section">
+            <div class="section-header">
+                <h2>Statistiques mensuelles</h2>
+            </div>
+            <div class="stats-mensuelles">
+                <div class="stat-item">
+                    <span class="stat-label">Interventions effectuées</span>
+                    <span class="stat-valeur">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Heures travaillées</span>
+                    <span class="stat-valeur">0h</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Nouveaux clients</span>
+                    <span class="stat-valeur">0</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/includes.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

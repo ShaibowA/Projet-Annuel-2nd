@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon abonnement - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="header-prestataire"></div>
+
+    <main class="dashboard-container">
+        <div class="page-header">
+            <h1>Mon abonnement</h1>
+        </div>
+
+        <section class="abonnement-section">
+            <div class="abonnement-card" id="abonnement-actuel">
+                <div class="card-header">
+                    <h2>Abonnement actuel</h2>
+                    <span class="badge statut-abonnement">Chargement...</span>
+                </div>
+                <div class="card-body">
+                    <div class="message-vide">
+                        <i class="fas fa-spinner fa-spin" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                        <p>Chargement des informations...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="offres-section">
+            <h2>Offres d'abonnement disponibles</h2>
+            <div class="offres-grid">
+                <div class="offre-card">
+                    <div class="offre-header">
+                        <h3>Basique</h3>
+                        <p class="offre-prix">29.99 € <span>/mois</span></p>
+                    </div>
+                    <div class="offre-body">
+                        <ul class="offre-avantages">
+                            <li><i class="fas fa-check"></i> Visibilité standard</li>
+                            <li><i class="fas fa-check"></i> Accès aux demandes de réservation</li>
+                            <li><i class="fas fa-check"></i> Support par email</li>
+                        </ul>
+                    </div>
+                    <button class="btn-primary" onclick="payerAbonnement('basique', 29.99)" style="margin-top: 20px; width: 100%;">
+                        <i class="fas fa-credit-card"></i> Souscrire
+                    </button>
+                </div>
+
+                <div class="offre-card offre-premium">
+                    <div class="offre-badge">Recommandé</div>
+                    <div class="offre-header">
+                        <h3>Premium</h3>
+                        <p class="offre-prix">49.99 € <span>/mois</span></p>
+                    </div>
+                    <div class="offre-body">
+                        <ul class="offre-avantages">
+                            <li><i class="fas fa-check"></i> Visibilité prioritaire</li>
+                            <li><i class="fas fa-check"></i> Accès aux demandes en priorité</li>
+                            <li><i class="fas fa-check"></i> Support prioritaire</li>
+                            <li><i class="fas fa-check"></i> Badge vérifié</li>
+                        </ul>
+                    </div>
+                    <button class="btn-primary" onclick="payerAbonnement('premium', 49.99)" style="margin-top: 20px; width: 100%;">
+                        <i class="fas fa-credit-card"></i> Souscrire
+                    </button>
+                </div>
+
+                <div class="offre-card">
+                    <div class="offre-header">
+                        <h3>Pro</h3>
+                        <p class="offre-prix">79.99 € <span>/mois</span></p>
+                    </div>
+                    <div class="offre-body">
+                        <ul class="offre-avantages">
+                            <li><i class="fas fa-check"></i> Visibilité maximale</li>
+                            <li><i class="fas fa-check"></i> Demandes exclusives</li>
+                            <li><i class="fas fa-check"></i> Support dédié 24/7</li>
+                            <li><i class="fas fa-check"></i> Badge Pro</li>
+                            <li><i class="fas fa-check"></i> Statistiques avancées</li>
+                        </ul>
+                    </div>
+                    <button class="btn-primary" onclick="payerAbonnement('pro', 79.99)" style="margin-top: 20px; width: 100%;">
+                        <i class="fas fa-credit-card"></i> Souscrire
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-card">
+                <h3><i class="fas fa-info-circle"></i> Informations importantes</h3>
+                <ul>
+                    <li>L'abonnement est sans engagement, résiliable à tout moment</li>
+                    <li>Les paiements sont sécurisés via Stripe</li>
+                    <li>Vous recevrez une facture par email chaque mois</li>
+                    <li>Le niveau de référencement détermine votre visibilité dans les recherches</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/includes.js"></script>
+    <script src="js/abonnement.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Réservations - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+
+        <main class="contenu-principal">
+
+            <div class="bienvenue">
+                <h1 data-i18n="reservations.title">Mes Réservations</h1>
+                <p data-i18n="reservations.subtitle">Gérez toutes vos réservations de services</p>
+            </div>
+
+            <div class="stats-reservations">
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="reservations.total">Total</span>
+                </div>
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="reservations.upcoming">À venir</span>
+                </div>
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="reservations.completed">Terminées</span>
+                </div>
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="reservations.cancelled">Annulées</span>
+                </div>
+            </div>
+
+            <div class="barre-filtres">
+                <button class="filtre actif" data-filter="toutes">
+                    <i class="fas fa-list"></i> <span data-i18n="reservations.all">Toutes</span>
+                </button>
+                <button class="filtre" data-filter="avenir">
+                    <i class="fas fa-calendar-check"></i> <span data-i18n="reservations.upcoming">À venir</span>
+                </button>
+                <button class="filtre" data-filter="en_attente">
+                    <i class="fas fa-clock"></i> <span data-i18n="reservations.pending">En attente</span>
+                </button>
+                <button class="filtre" data-filter="confirmees">
+                    <i class="fas fa-check-circle"></i> <span data-i18n="reservations.confirmed">Confirmées</span>
+                </button>
+                <button class="filtre" data-filter="terminees">
+                    <i class="fas fa-flag-checkered"></i> <span data-i18n="reservations.completed">Terminées</span>
+                </button>
+                <button class="filtre" data-filter="annulees">
+                    <i class="fas fa-times-circle"></i> <span data-i18n="reservations.cancelled">Annulées</span>
+                </button>
+            </div>
+
+            <div class="section-contenu">
+                <h2 data-i18n="reservations.listTitle">Liste de vos réservations</h2>
+
+                <div class="liste-reservations">
+
+                    <div class="item-reservation">
+                        <div class="reservation-entete">
+                            <span class="numero-reservation">--</span>
+                            <span class="badge succes">--</span>
+                        </div>
+                        <div class="icone-service">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p><i class="fas fa-user"></i> --</p>
+                            <p><i class="fas fa-calendar"></i> -- • <i class="fas fa-clock"></i> --</p>
+                            <p><i class="fas fa-euro-sign"></i> --</p>
+                        </div>
+                        <div class="actions-reservation">
+                            <button class="btn-action-petit">
+                                <i class="fas fa-eye"></i> Détails
+                            </button>
+                            <button class="btn-action-petit danger">
+                                <i class="fas fa-times"></i> Annuler
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="reservation-entete">
+                            <span class="numero-reservation">--</span>
+                            <span class="badge succes">--</span>
+                        </div>
+                        <div class="icone-service">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p><i class="fas fa-user"></i> --</p>
+                            <p><i class="fas fa-calendar"></i> -- • <i class="fas fa-clock"></i> --</p>
+                            <p><i class="fas fa-euro-sign"></i> --</p>
+                        </div>
+                        <div class="actions-reservation">
+                            <button class="btn-action-petit">
+                                <i class="fas fa-eye"></i> Détails
+                            </button>
+                            <button class="btn-action-petit danger">
+                                <i class="fas fa-times"></i> Annuler
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="reservation-entete">
+                            <span class="numero-reservation">--</span>
+                            <span class="badge attente">--</span>
+                        </div>
+                        <div class="icone-service">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p><i class="fas fa-user"></i> --</p>
+                            <p><i class="fas fa-calendar"></i> -- • <i class="fas fa-clock"></i> --</p>
+                            <p><i class="fas fa-euro-sign"></i> --</p>
+                        </div>
+                        <div class="actions-reservation">
+                            <button class="btn-action-petit">
+                                <i class="fas fa-eye"></i> Détails
+                            </button>
+                            <button class="btn-action-petit danger">
+                                <i class="fas fa-times"></i> Annuler
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="reservation-entete">
+                            <span class="numero-reservation">--</span>
+                            <span class="badge neutre">--</span>
+                        </div>
+                        <div class="icone-service">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p><i class="fas fa-user"></i> --</p>
+                            <p><i class="fas fa-calendar"></i> -- • <i class="fas fa-clock"></i> --</p>
+                            <p><i class="fas fa-euro-sign"></i> --</p>
+                        </div>
+                        <div class="actions-reservation">
+                            <button class="btn-action-petit">
+                                <i class="fas fa-eye"></i> Détails
+                            </button>
+                            <button class="btn-action-petit success">
+                                <i class="fas fa-star"></i> Noter
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="reservation-entete">
+                            <span class="numero-reservation">--</span>
+                            <span class="badge neutre">--</span>
+                        </div>
+                        <div class="icone-service">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p><i class="fas fa-user"></i> --</p>
+                            <p><i class="fas fa-calendar"></i> -- • <i class="fas fa-clock"></i> --</p>
+                            <p><i class="fas fa-euro-sign"></i> --</p>
+                        </div>
+                        <div class="actions-reservation">
+                            <button class="btn-action-petit">
+                                <i class="fas fa-eye"></i> Détails
+                            </button>
+                            <button class="btn-action-petit success">
+                                <i class="fas fa-star"></i> Noter
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="reservation-entete">
+                            <span class="numero-reservation">--</span>
+                            <span class="badge erreur">--</span>
+                        </div>
+                        <div class="icone-service">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p><i class="fas fa-user"></i> --</p>
+                            <p><i class="fas fa-calendar"></i> -- • <i class="fas fa-clock"></i> --</p>
+                            <p><i class="fas fa-euro-sign"></i> --</p>
+                        </div>
+                        <div class="actions-reservation">
+                            <button class="btn-action-petit">
+                                <i class="fas fa-eye"></i> Détails
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <div class="overlay" id="overlay-notation" onclick="fermerModaleNotation()"></div>
+    <div class="modal" id="modaleNotation" style="display:none;">
+        <h3><i class="fas fa-star"></i> <span data-i18n="reservations.evaluation.title">Évaluer la prestation</span></h3>
+        <p data-i18n="reservations.evaluation.yourRating">Votre note :</p>
+        <div class="etoiles-notation">
+            <i class="fas fa-star etoile-notation" onclick="selectionnerNote(1)"></i>
+            <i class="fas fa-star etoile-notation" onclick="selectionnerNote(2)"></i>
+            <i class="fas fa-star etoile-notation" onclick="selectionnerNote(3)"></i>
+            <i class="fas fa-star etoile-notation" onclick="selectionnerNote(4)"></i>
+            <i class="fas fa-star etoile-notation" onclick="selectionnerNote(5)"></i>
+        </div>
+        <textarea id="commentaire-eval" rows="4"></textarea>
+        <div class="modal-footer">
+            <button class="btn-annuler" onclick="fermerModaleNotation()"><span data-i18n="reservations.evaluation.cancel">Annuler</span></button>
+            <button class="btn-envoyer-modal" onclick="soumettreEvaluation()">
+                <i class="fas fa-paper-plane"></i> <span data-i18n="reservations.evaluation.submit">Soumettre</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/reservations.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, 
+  initial-scale=1.0">
+      <title>Abonnement requis - SilverHappy</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.
+  com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <style>
+          * {
+              margin: 0;
+              padding: 0;
+              box-sizing: border-box;
+          }
+
+          body {
+              font-family: Arial, sans-serif;
+              background: linear-gradient(135deg, #667eea
+  0%, #764ba2 100%);
+              min-height: 100vh;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 20px;
+          }
+
+          .container {
+              background: white;
+              border-radius: 20px;
+              padding: 50px;
+              max-width: 500px;
+              text-align: center;
+              box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+          }
+
+          .icon-blocked {
+              width: 150px;
+              height: 150px;
+              margin: 0 auto 30px;
+              position: relative;
+          }
+
+          .circle {
+              width: 150px;
+              height: 150px;
+              border: 8px solid #e74c3c;
+              border-radius: 50%;
+              position: relative;
+          }
+
+          .bar {
+              width: 120px;
+              height: 8px;
+              background: #e74c3c;
+              position: absolute;
+              top: 50%;
+              left: 50%;
+              transform: translate(-50%, -50%)
+  rotate(45deg);
+          }
+
+          h1 {
+              font-size: 28px;
+              color: #333;
+              margin-bottom: 15px;
+          }
+
+          p {
+              font-size: 16px;
+              color: #666;
+              margin-bottom: 30px;
+              line-height: 1.6;
+          }
+
+          .btn-subscribe {
+              background: linear-gradient(135deg, #667eea
+  0%, #764ba2 100%);
+              color: white;
+              padding: 15px 40px;
+              border: none;
+              border-radius: 30px;
+              font-size: 18px;
+              font-weight: 600;
+              cursor: pointer;
+              text-decoration: none;
+              display: inline-block;
+              transition: transform 0.3s ease;
+          }
+
+          .btn-subscribe:hover {
+              transform: translateY(-3px);
+          }
+
+          .btn-back {
+              display: block;
+              margin-top: 20px;
+              color: #999;
+              text-decoration: none;
+              font-size: 14px;
+          }
+
+          .btn-back:hover {
+              color: #667eea;
+          }
+      </style>
+  </head>
+  <body>
+      <div class="container">
+          <div class="icon-blocked">
+              <div class="circle">
+                  <div class="bar"></div>
+              </div>
+          </div>
+
+          <h1>Abonnement requis</h1>
+          <p>Pour utiliser ce service et accéder à toutes
+  les fonctionnalités de la plateforme, veuillez vous
+  abonner.</p>
+
+          <a href="abonnement.html" class="btn-subscribe">
+              <i class="fas fa-crown"></i> S'abonner
+  maintenant
+          </a>
+
+          <a href="index.html" class="btn-back">Retour au
+  tableau de bord</a>
+      </div>
+  </body>
+  </html>

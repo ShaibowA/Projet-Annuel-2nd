@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation en cours - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .validation-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 30px;
+        }
+        .validation-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .validation-header h1 {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        .statut-badge {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            background: var(--warning);
+            color: white;
+        }
+        .info-card {
+            background: var(--bg-white);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+        .info-card h2 {
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .prestations-liste {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .prestation-item {
+            padding: 15px;
+            background: var(--bg-main);
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--primary);
+        }
+        .prestation-item h3 {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        .prestation-item p {
+            font-size: 14px;
+            color: var(--text-medium);
+            margin: 5px 0;
+        }
+        .documents-liste {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .document-item {
+            padding: 20px;
+            background: var(--bg-main);
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--warning);
+        }
+        .document-item.valide {
+            border-left-color: var(--success);
+        }
+        .document-item.refuse {
+            border-left-color: var(--danger);
+        }
+        .document-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .document-header h3 {
+            font-size: 18px;
+            color: var(--text-dark);
+            margin: 0;
+        }
+        .upload-zone {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+        .upload-zone input[type="file"] {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border: 2px dashed var(--primary);
+            border-radius: var(--radius-md);
+            margin-bottom: 10px;
+            background: var(--bg-white);
+        }
+        .btn-upload {
+            padding: 10px 20px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-upload:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .document-info {
+            padding: 10px;
+            background: var(--bg-white);
+            border-radius: var(--radius-md);
+            margin-top: 10px;
+        }
+        .text-muted {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+        .logout-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 24px;
+            background: var(--danger);
+            color: white;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .logout-link:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="validation-container">
+        <div class="validation-header">
+            <h1><i class="fas fa-clock"></i> Validation de votre compte en cours</h1>
+            <p class="statut-badge" id="statut-badge">En attente de validation</p>
+        </div>
+
+        <div class="info-card">
+            <h2><i class="fas fa-info-circle"></i> Informations</h2>
+            <p>Votre demande d'inscription en tant que prestataire est en cours de traitement.</p>
+            <p>L'administration examine votre profil et les prestations que vous proposez.</p>
+            <p id="info-presta">Vous serez notifié dès que votre compte sera validé.</p>
+            <div style="margin-top: 15px;">
+                <strong>Types de services déclarés :</strong>
+                <div id="types-services-declares" style="margin-top: 8px;"></div>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h2><i class="fas fa-briefcase"></i> Vos prestations proposées</h2>
+            <div class="prestations-liste" id="prestations-liste">
+                <p class="text-muted">Chargement...</p>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h2><i class="fas fa-file-alt"></i> Documents demandés</h2>
+            <div class="documents-liste" id="documents-liste">
+                <p class="text-muted">Aucun document demandé pour le moment</p>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="../login.html" class="logout-link" id="logout-link">
+                <i class="fas fa-sign-out-alt"></i> Se déconnecter
+            </a>
+        </div>
+    </div>
+
+    <script src="../js/includes.js"></script>
+    <script src="js/compte-en-attente.js"></script>
+</body>
+</html>

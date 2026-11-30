@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy — Évaluations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="../assets/admin.css" rel="stylesheet">
+</head>
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Évaluations</div>
+                <div class="barre-sous-titre">Consultation des évaluations de la plateforme</div>
+            </div>
+        </div>
+
+        <div class="contenu">
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-4">
+                    <div class="stat">
+                        <div class="stat-icone bleu"><i class="bi bi-star"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-total"></div>
+                            <div class="stat-libelle">Total évaluations</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-4">
+                    <div class="stat">
+                        <div class="stat-icone vert"><i class="bi bi-star-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-moyenne"></div>
+                            <div class="stat-libelle">Note moyenne</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-4">
+                    <div class="stat">
+                        <div class="stat-icone orange"><i class="bi bi-emoji-smile"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-satisfaction"></div>
+                            <div class="stat-libelle">Taux satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carte mb-4">
+                <div class="carte-entete">
+                    <span class="carte-titre">Liste des évaluations</span>
+                    <div class="d-flex gap-2 align-items-center">
+                        <select class="form-select form-select-sm" id="filtre-note" style="width:auto">
+                            <option value="tous">Toutes les notes</option>
+                            <option value="5">5 étoiles</option>
+                            <option value="4">4 étoiles</option>
+                            <option value="3">3 étoiles</option>
+                            <option value="2">2 étoiles</option>
+                            <option value="1">1 étoile</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="p-3">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Senior</th>
+                                    <th>Prestataire</th>
+                                    <th>Prestation</th>
+                                    <th>Note</th>
+                                    <th>Commentaire</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="liste-evaluations"></tbody>
+                        </table>
+                    </div>
+                    <div id="vide" class="vide" style="display:none">
+                        <i class="bi bi-star"></i><p>Aucune évaluation trouvée</p>
+                    </div>
+                </div>
+
+                <div class="px-4 py-2" style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)">
+                    <span id="compteur"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/evaluation.js"></script>
+
+</body>
+</html>

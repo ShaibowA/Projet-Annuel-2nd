@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Prestations - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-prestataire"></div>
+
+    <div class="dashboard-container">
+        <main class="contenu-principal">
+
+            <div class="page-header">
+                <h1>Mes Prestations</h1>
+                <p>Gérez vos prestations proposées aux adhérents</p>
+            </div>
+
+            <div class="section-contenu">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+                    <h2>Mes prestations</h2>
+                    <button onclick="ouvrirModal()"
+                        style="background: linear-gradient(135deg, #1F7DD8, #42A5F5); color: white; border: none; border-radius: 25px; padding: 12px 28px; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 15px rgba(31, 125, 216, 0.3); display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease;">
+                        <i class="fas fa-plus"></i> Ajouter une prestation
+                    </button>
+                </div>
+
+                <div id="liste-prestations">
+                    <p style="text-align:center; padding:20px; color:#666;">Chargement...</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <div id="modal"
+        style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1000; overflow-y:auto;">
+        <div style="background:white; margin:5% auto; padding:30px; border-radius:12px; max-width:500px; width:90%;">
+            <h2 id="modal-titre">Ajouter une prestation</h2>
+
+            <div class="champ" style="margin-top:15px;">
+                <label>Nom *</label>
+                <input type="text" id="input-nom" class="form-input">
+            </div>
+
+            <div class="champ" style="margin-top:15px;">
+                <label>Tarif (€) *</label>
+                <input type="number" id="input-tarif" step="0.01" class="form-input">
+            </div>
+
+            <div class="champ" style="margin-top:15px;">
+                <label>Type de prestation *</label>
+                <select id="input-type" class="form-input">
+                    <option value="duree_fixe">Durée fixe (ex: massage, cours...)</option>
+                    <option value="duree_libre">Sans durée fixe (ex: coiffure, bricolage...)</option>
+                </select>
+            </div>
+
+            <div class="champ" style="margin-top:15px;" id="champ-duree">
+                <label>Durée (minutes)</label>
+                <input type="number" id="input-duree" class="form-input">
+            </div>
+
+            <div class="champ" style="margin-top:15px;">
+                <label>Catégorie</label>
+                <select id="input-categorie" class="form-input">
+                    <option value="">-- Choisir --</option>
+                    <option value="aide-domicile">Aide à domicile</option>
+                    <option value="soins">Soins médicaux</option>
+                    <option value="bricolage">Bricolage</option>
+                    <option value="jardinage">Jardinage</option>
+                    <option value="coiffure">Coiffure</option>
+                    <option value="transport">Transport</option>
+                    <option value="autre">Autre</option>
+                </select>
+            </div>
+
+            <div class="champ" style="margin-top:15px;">
+                <label>Lieu *</label>
+                <select id="input-lieu" class="form-input">
+                    <option value="domicile">À domicile</option>
+                    <option value="paris_11">Paris 11ème</option>
+                    <option value="paris_13">Paris 13ème</option>
+                    <option value="paris_17">Paris 17ème</option>
+                    <option value="paris_18">Paris 18ème</option>
+                    <option value="montreuil">Montreuil</option>
+                    <option value="creteil">Créteil</option>
+                    <option value="fontainebleau">Fontainebleau</option>
+                    <option value="creil">Creil</option>
+                    <option value="rouen">Rouen</option>
+                </select>
+            </div>
+
+            <div class="champ" style="margin-top:15px;">
+                <label>Description</label>
+                <textarea id="input-description" class="form-input" rows="3"></textarea>
+            </div>
+
+            <div style="display:flex; gap:10px; margin-top:20px; justify-content:flex-end;">
+                <button onclick="fermerModal()"
+                    style="background: #f0f4f8; color: #555; border: none; border-radius: 25px; padding: 12px 28px; font-size: 15px; font-weight: 600; cursor: pointer;">
+                    <i class="fas fa-times"></i> Annuler
+                </button>
+                <button onclick="sauvegarder()"
+                    style="background: linear-gradient(135deg, #1F7DD8, #42A5F5); color: white; border: none; border-radius: 25px; padding: 12px 28px; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 15px rgba(31, 125, 216, 0.3); display: inline-flex; align-items: center; gap: 8px;">
+                    <i class="fas fa-save"></i> Sauvegarder
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/verification-abonnement.js"></script>
+    <script src="js/prestations.js?v=2"></script>
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy — Messagerie</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/admin.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Messagerie Admin</div>
+                <div class="barre-sous-titre">Boîte de réception unifiée</div>
+            </div>
+        </div>
+        <div class="contenu">
+
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone violet"><i class="bi bi-chat-dots-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-total">0</div>
+                            <div class="stat-libelle">Conversations</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone jaune"><i class="bi bi-envelope-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-non-lus">0</div>
+                            <div class="stat-libelle">Non lus</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone vert"><i class="bi bi-check-circle-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-ouvertes">0</div>
+                            <div class="stat-libelle">Ouvertes</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone rouge"><i class="bi bi-x-circle-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-fermees">0</div>
+                            <div class="stat-libelle">Fermées</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conteneur-messagerie">
+
+                <div class="liste-conversations">
+                    <div class="liste-conversations-header">
+                        <i class="bi bi-inbox me-2"></i> Boîte de réception
+                    </div>
+                    
+                    <div style="padding: 15px 20px 0;">
+                        <button class="bouton bouton-discret w-100" style="justify-content: center; border-color: rgba(255,255,255,0.1); color: var(--texte);" onclick="ouvrirCompositeur()">
+                            <i class="bi bi-pencil-square"></i> Nouveau message
+                        </button>
+                    </div>
+
+                    <div style="padding:15px; border-bottom:1px solid var(--bordure);">
+                        <div class="recherche" style="width: 100%;">
+                            <i class="bi bi-search"></i>
+                            <input type="text" id="recherche-conversation" placeholder="Rechercher..." oninput="rechercher(this.value)">
+                        </div>
+                    </div>
+                    
+                    <div id="bloc-liste"></div>
+                </div>
+
+                <div class="zone-chat" id="zone-chat">
+                    <div class="vide-chat d-flex flex-column align-items-center justify-content-center h-100" style="background: var(--fond);">
+                        <div class="enveloppe-icon mb-3">
+                            <i class="bi bi-envelope-paper-fill" style="font-size: 40px; color: #6c757d;"></i>
+                        </div>
+                        <h5 class="text-white fw-bold mb-2">Sélectionner un élément pour le lire</h5>
+                        <p class="text-muted">Aucun élément sélectionné</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="fond-modale" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:1040;" onclick="fermerModal()"></div>
+
+    <div id="fenetre-modale" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); width:600px; max-width:90%; z-index:1050; background-color:#1e1e2d; border:1px solid #323248; border-radius:10px; flex-direction:column; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+        <div style="padding:15px 20px; border-bottom:1px solid #323248; display:flex; justify-content:space-between; align-items:center;">
+            <h5 style="margin:0; color:#fff; font-weight:600;">Nouveau message</h5>
+            <button onclick="fermerModal()" style="background:none; border:none; color:#a1a5b7; cursor:pointer; font-size:24px;">&times;</button>
+        </div>
+        <div style="padding:20px; display:flex; flex-direction:column; gap:15px;">
+            <select id="type-dest" class="form-select" onchange="chargerListeDest()" style="background-color:#151521; color:#fff; border:1px solid #323248; padding:10px; border-radius:6px;">
+                <option value="" disabled selected>Envoyer à : Adhérent ou Prestataire ?</option>
+                <option value="adherent">Un Adhérent (Client)</option>
+                <option value="prestataire">Un Prestataire</option>
+            </select>
+            <select id="liste-dest" class="form-select d-none" style="background-color:#151521; color:#fff; border:1px solid #323248; padding:10px; border-radius:6px;"></select>
+            <input type="text" id="sujet" placeholder="Objet" style="background-color:#151521; color:#fff; border:1px solid #323248; padding:10px; border-radius:6px;">
+            <textarea id="premier-message" placeholder="Votre message..." style="height:150px; resize:none; background-color:#151521; color:#fff; border:1px solid #323248; padding:10px; border-radius:6px;"></textarea>
+        </div>
+        <div style="padding:15px 20px; border-top:1px solid #323248; display:flex; justify-content:flex-end;">
+            <button onclick="envoyer()" style="background:#0d6efd; color:white; border:none; padding:8px 20px; border-radius:6px; font-weight:600; cursor:pointer;"><i class="far fa-paper-plane me-2"></i> Envoyer</button>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/messagerie.js"></script>
+</body>
+</html>

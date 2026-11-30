@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy — Adhérents</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/admin.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Adhérents</div>
+                <div class="barre-sous-titre">Gestion des adhérents</div>
+            </div>
+        </div>
+        <div class="contenu">
+
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone violet"><i class="bi bi-people-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-total">—</div>
+                            <div class="stat-libelle">Total</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone vert"><i class="bi bi-person-check-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-actifs">—</div>
+                            <div class="stat-libelle">1st Login effectué</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone jaune"><i class="bi bi-person-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-attente">—</div>
+                            <div class="stat-libelle">?</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone rouge"><i class="bi bi-person-plus-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-mois">—</div>
+                            <div class="stat-libelle">Ce mois</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carte">
+                <div class="carte-entete">
+                    <span class="carte-titre">Liste des adhérents</span>
+                    <div class="d-flex gap-2 flex-wrap align-items-center">
+                        <div class="recherche"><i class="bi bi-search"></i><input type="text" id="recherche"
+                                placeholder="Rechercher..."></div>
+                        <button class="btn btn-warning btn-sm" onclick="ouvrirModal()"><i class="bi bi-plus-lg"></i>
+                            Nouvel adhérent</button>
+                    </div>
+                </div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Id</th>
+                                <th>Adhérent</th>
+                                <th>Email</th>
+                                <th>Téléphone</th>
+                                <th>Ville</th>
+                                <th>Date naissance</th>
+                                <th>Inscription</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableau"></tbody>
+                    </table>
+                    <div id="vide" class="vide" style="display:none"><i class="bi bi-people"></i>
+                        <p>Aucun adhérent trouvé</p>
+                    </div>
+                </div>
+                <div class="px-4 py-2"
+                    style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)"><span
+                        id="compteur">—</span></div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalAdherent" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitre">Nouvel adhérent</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="adherent-id">
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label class="form-label">Prénom *</label>
+                            <input type="text" class="form-control" id="adherent-prenom">
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Nom *</label>
+                            <input type="text" class="form-control" id="adherent-nom">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email *</label>
+                        <input type="email" class="form-control" id="adherent-email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Mot de passe</label>
+                        <input type="password" class="form-control" id="adherent-password">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Téléphone</label>
+                        <input type="text" class="form-control" id="adherent-telephone">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Date de naissance</label>
+                        <input type="date" class="form-control" id="adherent-date-naissance">
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label class="form-label">Adresse</label>
+                            <input type="text" class="form-control" id="adherent-adresse">
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Ville</label>
+                            <input type="text" class="form-control" id="adherent-ville">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Code postal</label>
+                        <input type="text" class="form-control" id="adherent-code-postal">
+                    </div>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-warning" onclick="sauvegarder()">Sauvegarder</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/adherent.js"></script>
+</body>
+
+</html>

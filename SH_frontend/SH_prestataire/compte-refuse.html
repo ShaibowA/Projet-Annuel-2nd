@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte refusé - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .refuse-container {
+            max-width: 700px;
+            margin: 100px auto;
+            padding: 40px;
+            text-align: center;
+        }
+        .refuse-icon {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 30px;
+            border-radius: 50%;
+            background: var(--danger);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+        .refuse-card {
+            background: var(--bg-white);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+            border-top: 5px solid var(--danger);
+        }
+        .refuse-card h1 {
+            font-size: 28px;
+            color: var(--danger);
+            margin-bottom: 20px;
+        }
+        .refuse-card p {
+            font-size: 16px;
+            color: var(--text-medium);
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        .btn-contact {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 32px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-contact:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .btn-logout {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 28px;
+            background: var(--text-light);
+            color: white;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-logout:hover {
+            background: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="refuse-container">
+        <div class="refuse-icon">
+            <i class="fas fa-times-circle"></i>
+        </div>
+        <div class="refuse-card">
+            <h1>Demande refusée</h1>
+            <p>Nous sommes désolés, mais votre demande d'inscription en tant que prestataire a été refusée.</p>
+            <p>Cela peut être dû à plusieurs raisons : documents non conformes, activité ne correspondant pas aux critères de la plateforme, ou informations incomplètes.</p>
+            <p>Si vous pensez qu'il s'agit d'une erreur ou si vous souhaitez plus d'informations, n'hésitez pas à contacter notre équipe.</p>
+
+            <a href="mailto:contact@silverhappy.fr" class="btn-contact">
+                <i class="fas fa-envelope"></i> Contacter l'administration
+            </a>
+            <br>
+            <a href="../login.html" class="btn-logout" id="logout-link">
+                <i class="fas fa-sign-out-alt"></i> Se déconnecter
+            </a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('logout-link').addEventListener('click', function (e) {
+            e.preventDefault();
+            localStorage.removeItem('id');
+            localStorage.removeItem('role');
+            localStorage.removeItem('token');
+            window.location.href = '../index.html';
+        });
+    </script>
+</body>
+</html>

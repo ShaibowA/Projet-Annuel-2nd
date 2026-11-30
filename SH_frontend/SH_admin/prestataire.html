@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy — Prestataires</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/admin.css" rel="stylesheet">
+</head>
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Prestataires</div>
+                <div class="barre-sous-titre">Gestion des prestataires</div>
+            </div>
+        </div>
+        <div class="contenu">
+
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone violet"><i class="bi bi-people-fill"></i></div><div><div class="stat-valeur" id="stat-total">—</div><div class="stat-libelle">Total</div></div></div></div>
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone vert"><i class="bi bi-person-check-fill"></i></div><div><div class="stat-valeur">—</div><div class="stat-libelle">1st Login effectué</div></div></div></div>
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone jaune"><i class="bi bi-person-fill"></i></div><div><div class="stat-valeur">—</div><div class="stat-libelle">?</div></div></div></div>
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone rouge"><i class="bi bi-person-plus-fill"></i></div><div><div class="stat-valeur">—</div><div class="stat-libelle">Ce mois</div></div></div></div>
+            </div>
+
+            <div class="carte">
+                <div class="carte-entete">
+                    <span class="carte-titre">Liste des prestataires</span>
+                    <div class="d-flex gap-2 flex-wrap align-items-center">
+                        <div class="recherche"><i class="bi bi-search"></i><input type="text" id="recherche" placeholder="Rechercher..."></div>
+                        <button class="btn btn-warning btn-sm" onclick="ouvrirModal()"><i class="bi bi-plus-lg"></i> Nouveau prestataire</button>
+                    </div>
+                </div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Id</th>
+                                <th>Prestataire</th>
+                                <th>Email</th>
+                                <th>Téléphone</th>
+                                <th>Inscription</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableau"></tbody>
+                    </table>
+                    <div id="vide" class="vide" style="display:none"><i class="bi bi-people"></i><p>Aucun prestataire trouvé</p></div>
+                </div>
+                <div class="px-4 py-2" style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)"><span id="compteur">—</span></div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalPrestataire" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitre">Nouveau prestataire</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="prestataire-id">
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label class="form-label">Prénom *</label>
+                            <input type="text" class="form-control" id="prestataire-prenom">
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Nom *</label>
+                            <input type="text" class="form-control" id="prestataire-nom">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email *</label>
+                        <input type="email" class="form-control" id="prestataire-email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Mot de passe</label>
+                        <input type="password" class="form-control" id="prestataire-password">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Téléphone</label>
+                        <input type="text" class="form-control" id="prestataire-telephone">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Statut</label>
+                        <input type="text" class="form-control" id="prestataire-telephone">
+                    </div>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-warning" onclick="sauvegarder()">Sauvegarder</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalDetail" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Détails du prestataire</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="detail-presta-id">
+
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold mb-3">Informations</h6>
+                            <p><strong>Nom :</strong> <span id="detail-nom"></span></p>
+                            <p><strong>Email :</strong> <span id="detail-email"></span></p>
+                            <p><strong>Téléphone :</strong> <span id="detail-telephone"></span></p>
+                            <p><strong>SIRET :</strong> <span id="detail-siret"></span></p>
+                            <p><strong>Types de services :</strong> <span id="detail-types-services"></span></p>
+                            <p><strong>Statut :</strong> <span id="detail-statut"></span></p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold mb-3">Prestations proposées</h6>
+                            <div id="liste-prestations"></div>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <div class="mb-4">
+                        <h6 class="fw-bold mb-3">Demandes de documents</h6>
+                        <div id="liste-demandes"></div>
+                    </div>
+
+                    <hr>
+
+                    <div class="mb-3">
+                        <h6 class="fw-bold mb-3">Demander un document</h6>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <label class="form-label">Type de document *</label>
+                                <input type="text" class="form-control" id="type-document" placeholder="Ex: Kbis, Assurance...">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Description</label>
+                                <input type="text" class="form-control" id="desc-document" placeholder="Optionnel">
+                            </div>
+                            <div class="col-md-2 d-flex align-items-end">
+                                <button class="btn btn-primary w-100" onclick="demanderDocument()">
+                                    <i class="bi bi-plus"></i> Demander
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" onclick="validerProfilPrestataire()">
+                        <i class="bi bi-check-circle"></i> Valider le profil
+                    </button>
+                    <button type="button" class="btn btn-danger" onclick="refuserProfilPrestataire()">
+                        <i class="bi bi-x-circle"></i> Refuser le profil
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/prestataire.js"></script>
+</body>
+</html>

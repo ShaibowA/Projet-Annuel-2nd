@@ -1,0 +1,594 @@
+{
+  "header": {
+    "logout": "Logout",
+    "myAccount": "My account"
+  },
+  "navigation": {
+    "mySpace": "My Space",
+    "myReservations": "My Reservations",
+    "myQuotes": "My Quotes",
+    "myInvoices": "My Invoices",
+    "planning": "Schedule",
+    "myPlanning": "My Schedule",
+    "events": "Events",
+    "book": "Book a service",
+    "shop": "Shop",
+    "advice": "Advice",
+    "orders": "Orders",
+    "cart": "Cart",
+    "profile": "Profile",
+    "contact": "Contact"
+  },
+  "dashboard": {
+    "hello": "Hello",
+    "welcome": "Welcome to your personal space",
+    "upcomingReservations": "Upcoming reservations",
+    "registeredEvents": "Registered events",
+    "ordersInProgress": "Orders in progress",
+    "subscription": "Subscription",
+    "myReservations": "My upcoming reservations",
+    "upcomingEvents": "My upcoming events",
+    "seeAll": "See all my reservations",
+    "discoverMoreEvents": "Discover more events",
+    "noReservations": "No reservations scheduled at the moment",
+    "confirmed": "Confirmed",
+    "toConfirm": "To confirm",
+    "service": "Service",
+    "registered": "Registered",
+    "serviceType": "Service type",
+    "date": "Date",
+    "time": "Time",
+    "location": "Location",
+    "provider": "Provider",
+    "status": "Status",
+    "price": "Price",
+    "actions": "Actions",
+    "cancel": "Cancel",
+    "reschedule": "Reschedule",
+    "stats": {
+      "activeReservations": "Active reservations",
+      "completedServices": "Completed services",
+      "upcomingEvents": "Upcoming events",
+      "cartItems": "Cart items"
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "bookService": "Book a service",
+      "viewPlanning": "View schedule",
+      "browseShop": "Browse shop",
+      "viewEvents": "View events"
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "subtitle": "Manage your personal information",
+    "personalInfo": "Personal information",
+    "lastName": "Last name",
+    "firstName": "First name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "postalCode": "Postal code",
+    "country": "Country",
+    "birthDate": "Birth date",
+    "emergencyContact": "Emergency contact",
+    "emergencyContactName": "Emergency contact name",
+    "emergencyContactPhone": "Emergency contact phone",
+    "preferences": "Preferences",
+    "notifications": "Notifications",
+    "receiveEmailNotifications": "Receive email notifications",
+    "receiveSmsNotifications": "Receive SMS notifications",
+    "language": "Language",
+    "accessibility": "Accessibility",
+    "reducedMobility": "Reduced mobility",
+    "specificNeeds": "Specific needs",
+    "saveChanges": "Save changes",
+    "cancel": "Cancel",
+    "notProvided": "Not provided",
+    "subscription": {
+      "title": "My subscription",
+      "loading": "Loading...",
+      "noSubscription": "No subscription",
+      "noSubscriptionDesc": "You don't have an active subscription yet",
+      "subscribeNow": "Subscribe now",
+      "type": "Type",
+      "amount": "Amount",
+      "startDate": "Start date",
+      "endDate": "End date",
+      "status": "Status",
+      "statusActive": "Active",
+      "statusPending": "Pending payment",
+      "statusExpired": "Expired",
+      "cancellationScheduled": "Cancellation scheduled",
+      "cancellationScheduledDesc": "Your subscription remains active until",
+      "cancellationDate": "Cancellation date",
+      "cancelSubscription": "Cancel my subscription",
+      "confirmCancel": "Are you sure you want to cancel your subscription? You will keep access until the end date.",
+      "cancellationSuccess": "Cancellation successfully scheduled",
+      "cancellationError": "Error during cancellation",
+      "noActiveToCancel": "No active subscription to cancel",
+      "renewSubscription": "Renew my subscription"
+    }
+  },
+  "reservations": {
+    "title": "My Reservations",
+    "subtitle": "Manage all your service reservations",
+    "total": "Total",
+    "upcoming": "Upcoming",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "all": "All",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "listTitle": "Your reservations list",
+    "noReservations": "No reservations found.",
+    "details": "Details",
+    "cancel": "Cancel",
+    "rate": "Rate",
+    "accept": "Accept",
+    "refuse": "Refuse",
+    "status": {
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled",
+      "refused": "Refused",
+      "proposed": "Date proposed",
+      "completed": "Completed",
+      "pending": "Pending"
+    },
+    "evaluation": {
+      "title": "Rate the service",
+      "yourRating": "Your rating:",
+      "commentOptional": "Comment (optional)",
+      "cancel": "Cancel",
+      "submit": "Submit",
+      "alreadyRated": "✓ Already rated",
+      "commentHidden": "Comment hidden by moderation",
+      "pleaseSelectRating": "Please select a rating!",
+      "noInterventionSelected": "Error: no service selected",
+      "saveError": "Error saving evaluation",
+      "thankYou": "Thank you for your review!"
+    },
+    "confirm": {
+      "cancelReservation": "Do you want to cancel this reservation?",
+      "reservationConfirmed": "Reservation confirmed!",
+      "cancellationError": "Error during cancellation"
+    },
+    "fallback": {
+      "service": "Service",
+      "provider": "Provider"
+    }
+  },
+  "quotes": {
+    "title": "My Quotes",
+    "subtitle": "View and manage your received quotes",
+    "all": "All",
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "refused": "Refused",
+    "cancelled": "Cancelled",
+    "noQuotes": "No quotes found",
+    "quote": "Quote",
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "refused": "Refused",
+      "cancelled": "Cancelled"
+    },
+    "labels": {
+      "provider": "Provider:",
+      "createdOn": "Created on:",
+      "scheduledFor": "Scheduled for:",
+      "amount": "Amount:",
+      "validity": "Validity:",
+      "description": "Description:",
+      "days": "days"
+    },
+    "actions": {
+      "accept": "Accept",
+      "refuse": "Refuse",
+      "downloadPDF": "Download PDF"
+    },
+    "fallback": {
+      "noDescription": "No description"
+    },
+    "alerts": {
+      "accessDenied": "Access denied",
+      "serverError": "Server error, please retry",
+      "confirmAccept": "Do you really want to accept this quote?",
+      "acceptSuccess": "Quote accepted successfully!",
+      "acceptError": "Error accepting quote",
+      "confirmRefuse": "Do you really want to refuse this quote?",
+      "refuseSuccess": "Quote refused",
+      "refuseError": "Error refusing quote",
+      "pdfError": "Error generating PDF"
+    }
+  },
+  "invoices": {
+    "title": "My Invoices",
+    "subtitle": "View your invoice history",
+    "noInvoices": "No invoices found",
+    "noSubscriptionInvoices": "No subscription invoices",
+    "invoice": "Invoice",
+    "date": "Date:",
+    "amount": "Amount:",
+    "reservationNumber": "Reservation #:",
+    "service": "Service:",
+    "provider": "Provider:",
+    "paymentMethod": "Payment method:",
+    "subscriptionType": "Type:",
+    "downloadPDF": "Download PDF",
+    "tabs": {
+      "services": "Service Invoices",
+      "subscriptions": "Subscription Invoices"
+    },
+    "status": {
+      "unpaid": "Unpaid",
+      "paid": "Paid",
+      "cancelled": "Cancelled"
+    },
+    "alerts": {
+      "accessDenied": "Access denied",
+      "serverError": "Server error, please retry",
+      "pdfError": "Error generating PDF",
+      "pdfDownloadError": "Error downloading PDF"
+    }
+  },
+  "orders": {
+    "title": "My Orders",
+    "subtitle": "Track your orders from SilverHappy shop",
+    "stats": {
+      "total": "Total",
+      "inProgress": "In progress",
+      "delivered": "Delivered",
+      "totalSpent": "Total spent"
+    },
+    "filters": {
+      "all": "All",
+      "inProgress": "In progress",
+      "delivered": "Delivered"
+    },
+    "historyTitle": "Order history",
+    "table": {
+      "orderNumber": "Order #",
+      "products": "Products",
+      "date": "Date",
+      "amount": "Amount",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "pending": "Pending",
+      "paid": "Paid",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "actions": {
+      "details": "Details",
+      "track": "Track",
+      "review": "Review"
+    },
+    "noOrders": "No orders yet",
+    "continueShopping": "Continue shopping"
+  },
+  "planning": {
+    "title": "Service Schedule",
+    "myPlanning": "My Schedule",
+    "filterByService": "Filter by service",
+    "filterByProvider": "Filter by provider",
+    "chooseSlot": "Choose a time slot",
+    "loadingService": "Loading service...",
+    "noDuration": "No fixed duration",
+    "minutes": "min",
+    "myReservation": "My reservation",
+    "unavailable": "Unavailable",
+    "alerts": {
+      "pastDate": "Cannot book a past date",
+      "slotTaken": "This slot is already taken",
+      "requestSent": "Your request has been sent to the provider!"
+    },
+    "confirm": {
+      "requestSlot": "Request a reservation on {date} at {time}?",
+      "bookSlot": "Book on {date} from {start} to {end}?"
+    }
+  },
+  "myPlanning": {
+    "title": "My Schedule",
+    "subtitle": "Your confirmed reservations",
+    "reservation": "Reservation",
+    "popup": {
+      "time": "Time:",
+      "location": "Location:",
+      "provider": "Provider:"
+    },
+    "locations": {
+      "domicile": "At home",
+      "paris_11": "Paris 11th",
+      "paris_13": "Paris 13th",
+      "paris_17": "Paris 17th",
+      "paris_18": "Paris 18th",
+      "montreuil": "Montreuil",
+      "creteil": "Créteil",
+      "fontainebleau": "Fontainebleau",
+      "creil": "Creil",
+      "rouen": "Rouen"
+    }
+  },
+  "book": {
+    "title": "Book a Service",
+    "subtitle": "Choose the service you need",
+    "searchPlaceholder": "Search for a service...",
+    "allCategories": "All categories",
+    "categories": {
+      "domicile": "Home assistance",
+      "sante": "Health & Wellness",
+      "entretien": "Maintenance & Gardening",
+      "transport": "Transportation",
+      "numerique": "Digital assistance",
+      "loisirs": "Leisure & Culture"
+    },
+    "noService": "No service found",
+    "duration": {
+      "variable": "Variable",
+      "minutes": "min"
+    },
+    "price": {
+      "onQuote": "On quote"
+    },
+    "bookButton": "Book",
+    "new": "New",
+    "review": "review",
+    "reviews": "reviews",
+    "noDescription": "No description"
+  },
+  "events": {
+    "title": "My Events",
+    "subtitle": "Discover and manage your registered events",
+    "stats": {
+      "total": "Total events",
+      "upcoming": "Upcoming",
+      "completed": "Completed",
+      "myRegistrations": "My registrations"
+    },
+    "filters": {
+      "all": "All",
+      "upcoming": "Upcoming",
+      "registered": "Registered",
+      "completed": "Completed"
+    },
+    "listTitle": "My events",
+    "status": {
+      "notRegistered": "Not registered",
+      "registered": "Registered",
+      "completed": "Completed"
+    },
+    "labels": {
+      "places": "spots",
+      "review": "Review",
+      "unregister": "Unregister",
+      "register": "Register"
+    },
+    "discoverMore": "Discover more events",
+    "confirm": {
+      "leave": "Do you want to leave this event?"
+    },
+    "alerts": {
+      "registerSuccess": "Registration successful!",
+      "registerError": "Error during registration.",
+      "unregisterSuccess": "Unregistration successful!"
+    }
+  },
+  "shop": {
+    "title": "SilverHappy Shop",
+    "subtitle": "Discover our products and items tailored for seniors",
+    "filters": {
+      "all": "All products",
+      "furniture": "Furniture & Decor",
+      "fashion": "Fashion & Accessories",
+      "gastronomy": "Gastronomy",
+      "health": "Well-being & Health"
+    },
+    "searchPlaceholder": "Search for a product...",
+    "stock": {
+      "inStock": "In stock",
+      "lowStock": "Low stock",
+      "outOfStock": "Out of stock"
+    },
+    "priceUnavailable": "Price unavailable",
+    "noDescription": "No description available.",
+    "noProducts": "No products found",
+    "addToCart": "Add to cart",
+    "alerts": {
+      "insufficientStock": "Insufficient stock! Only",
+      "insufficientStockShort": "Insufficient stock!",
+      "items": "item(s) left."
+    },
+    "sidebar": {
+      "empty": "Your cart is empty"
+    }
+  },
+  "cart": {
+    "title": "My Cart",
+    "subtitle": "Check your items before finalizing your SilverHappy order.",
+    "empty": {
+      "title": "Your cart is empty",
+      "message": "Discover our services and products in the shop.",
+      "button": "Continue shopping"
+    },
+    "table": {
+      "product": "Product",
+      "unitPrice": "Unit price",
+      "quantity": "Quantity",
+      "total": "Total"
+    },
+    "backToShop": "Back to shop",
+    "summary": {
+      "title": "Order summary",
+      "totalTTC": "Total incl. VAT:",
+      "checkout": "Proceed to payment"
+    },
+    "confirm": {
+      "removeItem": "Remove this item from cart?"
+    },
+    "alerts": {
+      "emptyCart": "Your cart is empty!",
+      "paymentError": "Payment error",
+      "serviceUnavailable": "Unable to reach payment service."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "seeMore": "See more",
+    "seeLess": "See less",
+    "on": "On",
+    "location": "Paris and surroundings"
+  },
+  "empty": {
+    "noResults": "No results found",
+    "noReservations": "No reservations",
+    "noQuotes": "No quotes",
+    "noInvoices": "No invoices",
+    "noEvents": "No events",
+    "noProducts": "No products found",
+    "emptyCart": "Your cart is empty"
+  },
+  "alerts": {
+    "profileUpdated": "Profile updated successfully!",
+    "profileUpdateError": "Error updating profile",
+    "reservationCancelled": "Reservation cancelled",
+    "reservationCancelError": "Error cancelling reservation",
+    "addedToCart": "Product added to cart",
+    "removedFromCart": "Product removed from cart",
+    "orderPlaced": "Order placed successfully",
+    "orderError": "Error placing order",
+    "sessionExpired": "Session expired, please log in again",
+    "confirmCancel": "Are you sure you want to cancel?",
+    "confirmDelete": "Are you sure you want to delete?",
+    "unsavedChanges": "You have unsaved changes"
+  },
+  "placeholders": {
+    "searchServices": "Search for a service...",
+    "searchProducts": "Search for a product...",
+    "searchEvents": "Search for an event...",
+    "enterLastName": "Enter your last name",
+    "enterFirstName": "Enter your first name",
+    "enterEmail": "Enter your email",
+    "enterPhone": "Enter your phone",
+    "enterAddress": "Enter your address",
+    "enterCity": "Enter your city",
+    "enterPostalCode": "Enter your postal code",
+    "selectCountry": "Select a country",
+    "enterSpecificNeeds": "Describe your specific needs"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Send a message to the Silver Happy team",
+    "myMessages": "My messages",
+    "newButton": "New",
+    "newMessage": "New message",
+    "selectConversation": "Select a conversation or create a new one",
+    "noConversations": "No conversations",
+    "messagePlaceholder": "Your message...",
+    "you": "You",
+    "silverHappy": "Silver Happy",
+    "modal": {
+      "title": "New message",
+      "subjectPlaceholder": "Subject of your message *",
+      "messagePlaceholder": "Your message *",
+      "cancel": "Cancel",
+      "send": "Send"
+    },
+    "alerts": {
+      "fieldsRequired": "Subject and message are required!"
+    }
+  },
+  "advicePage": {
+    "title": "Our Advice",
+    "subtitle": "Discover our tips and advice to live well after 60",
+    "searchPlaceholder": "Search for advice...",
+    "noDescription": "No description."
+  },
+  "footer": {
+    "about": {
+      "title": "About",
+      "description": "SilverHappy is a platform dedicated to people aged 60 and over, offering events, scheduled services, and advice to help them live their daily lives better.",
+      "aboutUs": "About us",
+      "ourServices": "Our services",
+      "ourValues": "Our values",
+      "legalNotice": "Legal notice"
+    },
+    "resources": {
+      "title": "Resources",
+      "planService": "Schedule your service",
+      "advice": "Advice",
+      "help": "Help & Support",
+      "faq": "FAQ",
+      "tutorials": "Tutorials",
+      "blog": "Blog"
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address"
+    },
+    "followUs": "Follow us",
+    "copyright": "© 2025 SilverHappy. All rights reserved."
+  },
+  "subscriptionPage": {
+    "title": "My Subscription",
+    "subtitle": "Manage your SilverHappy subscription",
+    "currentSubscription": "Current subscription",
+    "loading": "Loading...",
+    "availableOffers": "Available subscription offers",
+    "noSubscription": "No active subscription",
+    "type": "Type",
+    "amount": "Amount",
+    "status": "Status",
+    "startDate": "Start",
+    "endDate": "End",
+    "active": "✓ Active",
+    "pending": "Pending",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "perMonth": "per month",
+    "perYear": "per year",
+    "saveBadge": "Save €12/year",
+    "subscribe": "Subscribe",
+    "benefits": {
+      "unlimitedAccess": "Unlimited access to services",
+      "bookings": "Service bookings",
+      "quotesInvoices": "Quotes and invoices",
+      "personalPlanning": "Personal schedule",
+      "bestPrice": "Best price"
+    },
+    "confirmSubscribe": "Subscribe to {type} plan for €{amount}?",
+    "paymentCanceled": "Payment canceled",
+    "sessionError": "Error creating payment session",
+    "error": "Error: ",
+    "activationSuccess": "Subscription activated successfully!",
+    "activationError": "Activation error: "
+  },
+  "subscriptionRequired": {
+    "title": "Subscription Required",
+    "message": "To access our booking, quote and planning services, you must subscribe to a SilverHappy subscription.",
+    "discoverOffers": "Discover our offers",
+    "backHome": "Back to home"
+  }
+}

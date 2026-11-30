@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy — Factures</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/admin.css" rel="stylesheet">
+</head>
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Factures</div>
+                <div class="barre-sous-titre">Gestion des factures clients, fournisseurs et abonnements</div>
+            </div>
+        </div>
+
+        <div class="contenu">
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-4"><div class="stat"><div class="stat-icone bleu"><i class="bi bi-receipt"></i></div><div><div class="stat-valeur" id="stat-clients">—</div><div class="stat-libelle">Factures clients</div></div></div></div>
+                <div class="col-6 col-xl-4"><div class="stat"><div class="stat-icone violet"><i class="bi bi-file-earmark-text"></i></div><div><div class="stat-valeur" id="stat-fournisseurs">—</div><div class="stat-libelle">Factures fournisseurs</div></div></div></div>
+                <div class="col-6 col-xl-4"><div class="stat"><div class="stat-icone vert"><i class="bi bi-credit-card"></i></div><div><div class="stat-valeur" id="stat-abonnements">—</div><div class="stat-libelle">Factures abonnements</div></div></div></div>
+            </div>
+
+            <ul class="nav nav-tabs mb-3" id="factureTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="client-tab" data-bs-toggle="tab" data-bs-target="#client" type="button" role="tab">Factures Clients</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="fournisseur-tab" data-bs-toggle="tab" data-bs-target="#fournisseur" type="button" role="tab">Factures Fournisseurs</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="abonnement-tab" data-bs-toggle="tab" data-bs-target="#abonnement" type="button" role="tab">Factures Abonnements</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="factureTabContent">
+                <div class="tab-pane fade show active" id="client" role="tabpanel">
+                    <div class="carte mb-4">
+                        <div class="carte-entete">
+                            <span class="carte-titre">Liste des factures clients</span>
+                            <div class="d-flex gap-2 align-items-center">
+                                <div class="recherche"><i class="bi bi-search"></i><input type="text" id="recherche-client" placeholder="Rechercher..."></div>
+                                <button class="btn btn-warning btn-sm" onclick="ouvrirModalClient()"><i class="bi bi-plus-lg"></i> Nouvelle facture</button>
+                            </div>
+                        </div>
+
+                        <div class="p-3">
+                            <div class="table-responsive">
+                                <table class="table table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th>N° Facture</th>
+                                            <th>Date</th>
+                                            <th>Client</th>
+                                            <th>Montant</th>
+                                            <th>Statut</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="liste-clients"></tbody>
+                                </table>
+                            </div>
+                            <div id="vide-client" class="vide" style="display:none">
+                                <i class="bi bi-receipt"></i><p>Aucune facture client trouvée</p>
+                            </div>
+                        </div>
+
+                        <div class="px-4 py-2" style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)">
+                            <span id="compteur-client">—</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="fournisseur" role="tabpanel">
+                    <div class="carte mb-4">
+                        <div class="carte-entete">
+                            <span class="carte-titre">Liste des factures fournisseurs</span>
+                            <div class="d-flex gap-2 align-items-center">
+                                <div class="recherche"><i class="bi bi-search"></i><input type="text" id="recherche-fournisseur" placeholder="Rechercher..."></div>
+                                <button class="btn btn-warning btn-sm" onclick="ouvrirModalFournisseur()"><i class="bi bi-plus-lg"></i> Nouvelle facture</button>
+                            </div>
+                        </div>
+
+                        <div class="p-3">
+                            <div class="table-responsive">
+                                <table class="table table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th>N° Facture</th>
+                                            <th>Date</th>
+                                            <th>Fournisseur</th>
+                                            <th>Montant</th>
+                                            <th>Commission</th>
+                                            <th>Montant Final</th>
+                                            <th>Statut</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="liste-fournisseurs"></tbody>
+                                </table>
+                            </div>
+                            <div id="vide-fournisseur" class="vide" style="display:none">
+                                <i class="bi bi-file-earmark-text"></i><p>Aucune facture fournisseur trouvée</p>
+                            </div>
+                        </div>
+
+                        <div class="px-4 py-2" style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)">
+                            <span id="compteur-fournisseur">—</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="abonnement" role="tabpanel">
+                    <div class="carte mb-4">
+                        <div class="carte-entete">
+                            <span class="carte-titre">Liste des factures d'abonnement prestataire</span>
+                            <div class="d-flex gap-2 align-items-center">
+                                <div class="recherche"><i class="bi bi-search"></i><input type="text" id="recherche-abonnement" placeholder="Rechercher..."></div>
+                            </div>
+                        </div>
+
+                        <div class="p-3">
+                            <div class="table-responsive">
+                                <table class="table table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th>N° Facture</th>
+                                            <th>Date</th>
+                                            <th>Prestataire</th>
+                                            <th>Type</th>
+                                            <th>Montant</th>
+                                            <th>Statut</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="liste-abonnements"></tbody>
+                                </table>
+                            </div>
+                            <div id="vide-abonnement" class="vide" style="display:none">
+                                <i class="bi bi-credit-card"></i><p>Aucune facture d'abonnement trouvée</p>
+                            </div>
+                        </div>
+
+                        <div class="px-4 py-2" style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)">
+                            <span id="compteur-abonnement">—</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalClient" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitreClient">Nouvelle facture client</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="client-id">
+
+                    <div class="mb-3">
+                        <label class="form-label">Numéro facture</label>
+                        <input type="text" class="form-control" id="client-numero" placeholder="Auto-généré si vide">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Montant (€)</label>
+                        <input type="number" class="form-control" id="client-montant" step="0.01" min="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Statut</label>
+                        <select class="form-select" id="client-statut">
+                            <option value="impaye">Impayé</option>
+                            <option value="paye">Payé</option>
+                            <option value="annule">Annulé</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">ID Réservation (optionnel)</label>
+                        <input type="number" class="form-control" id="client-reservation" min="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">ID Adhérent (optionnel)</label>
+                        <input type="number" class="form-control" id="client-adherent" min="0">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-warning" onclick="sauvegarderClient()">Sauvegarder</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalFournisseur" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitreFournisseur">Nouvelle facture fournisseur</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="fournisseur-id">
+
+                    <div class="mb-3">
+                        <label class="form-label">Numéro facture</label>
+                        <input type="text" class="form-control" id="fournisseur-numero" placeholder="Auto-généré si vide">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Montant (€)</label>
+                        <input type="number" class="form-control" id="fournisseur-montant" step="0.01" min="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Commission (€)</label>
+                        <input type="number" class="form-control" id="fournisseur-commission" step="0.01" min="0" value="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Montant Final (€)</label>
+                        <input type="number" class="form-control" id="fournisseur-montant-final" step="0.01" min="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Statut</label>
+                        <select class="form-select" id="fournisseur-statut">
+                            <option value="impaye">Impayé</option>
+                            <option value="paye">Payé</option>
+                            <option value="annule">Annulé</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">ID Réservation (optionnel)</label>
+                        <input type="number" class="form-control" id="fournisseur-reservation" min="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">ID Prestataire (optionnel)</label>
+                        <input type="number" class="form-control" id="fournisseur-prestataire" min="0">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-warning" onclick="sauvegarderFournisseur()">Sauvegarder</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/facture.js"></script>
+</body>
+</html>

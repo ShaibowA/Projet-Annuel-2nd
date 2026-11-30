@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Espace - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intro.js/8.3.2/introjs.min.css">
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+</head>
+
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+
+
+        <main class="contenu-principal">
+
+            <div class="bienvenue">
+                <h1 id="welcome-message">Bonjour --</h1>
+                <p data-i18n="dashboard.welcome">Bienvenue sur votre espace personnel</p>
+            </div>
+
+            <div class="grille-cartes">
+
+                <div class="carte-info">
+                    <div class="icone-carte bleu">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="texte-carte">
+                        <div class="chiffre" id="stat-reservations">--</div>
+                        <div class="label" data-i18n="dashboard.upcomingReservations">Réservations à venir</div>
+                    </div>
+                </div>
+
+                <div class="carte-info">
+                    <div class="icone-carte vert">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="texte-carte">
+                        <div class="chiffre" id="stat-events">--</div>
+                        <div class="label" data-i18n="dashboard.registeredEvents">Événements inscrits</div>
+                    </div>
+                </div>
+
+                <div class="carte-info">
+                    <div class="icone-carte orange">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="texte-carte">
+                        <div class="chiffre" id="stat-orders">--</div>
+                        <div class="label" data-i18n="dashboard.ordersInProgress">Commandes en cours</div>
+                    </div>
+                </div>
+
+                <div class="carte-info">
+                    <div class="icone-carte jaune">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="texte-carte">
+                        <div class="chiffre" id="stat-subscription" style="font-size: 20px;">--</div>
+                        <div class="label" data-i18n="dashboard.subscription">Abonnement</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="section-contenu">
+                <h2 data-i18n="dashboard.myReservations">Mes prochaines réservations</h2>
+
+                <div class="liste-reservations" id="reservations-list">
+                    <div class="item-reservation">
+                        <div class="icone-service">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p>--</p>
+                        </div>
+                        <span class="badge succes">--</span>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="icone-service">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p>--</p>
+                        </div>
+                        <span class="badge succes">--</span>
+                    </div>
+
+                    <div class="item-reservation">
+                        <div class="icone-service">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="info-reservation">
+                            <h3>--</h3>
+                            <p>--</p>
+                        </div>
+                        <span class="badge attente">--</span>
+                    </div>
+                </div>
+
+                <div class="pied-section">
+                    <a href="reservations.html" class="bouton-voir-plus">
+                        <span data-i18n="dashboard.seeAll">Voir toutes mes réservations</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="section-contenu">
+                <h2 data-i18n="dashboard.upcomingEvents">Mes prochains événements</h2>
+
+                <div class="liste-evenements">
+                    <div class="item-evenement">
+                        <div class="date-evenement">
+                            <div class="jour">--</div>
+                            <div class="mois">--</div>
+                        </div>
+                        <div class="info-evenement">
+                            <h3>--</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> --</p>
+                        </div>
+                        <span class="badge succes">--</span>
+                    </div>
+
+                    <div class="item-evenement">
+                        <div class="date-evenement">
+                            <div class="jour">--</div>
+                            <div class="mois">--</div>
+                        </div>
+                        <div class="info-evenement">
+                            <h3>--</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> --</p>
+                        </div>
+                        <span class="badge succes">--</span>
+                    </div>
+                </div>
+
+                <div class="pied-section">
+                    <a href="../evenements.html" class="bouton-voir-plus">
+                        <span data-i18n="dashboard.discoverMoreEvents">Découvrir plus d'événements</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+        </main>
+
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intro.js/8.3.2/intro.min.js"></script>
+    <script>
+        setTimeout(() => {
+            introJs().setOptions({
+                steps:[{
+                    title: 'Bienvenue',
+                    intro: 'Un petit tutoriel pour vous aider avec votre espace personnel'
+                },
+                {
+                    element: document.querySelector('a[href="index.html"].nav-link'),
+                    title: 'Mon Espace',
+                    intro: 'Voici votre espace pour gérer vos activités'
+                },
+                                {
+                    element: document.querySelector('a[href="reservations.html"].nav-link'),
+                    title: 'Mes réservations',
+                    intro: 'Ici, nous avons les réservations'
+                },
+                                {
+                    element: document.querySelector('a[href="evenements.html"].nav-link'),
+                    title: 'Evenements',
+                    intro: 'Ici, nous avons les évenements'
+                },
+                                {
+                    element: document.querySelector('a[href="reserver.html"].nav-link'),
+                    title: 'Reserver',
+                    intro: 'Ici, vous pouvez faire vos réservations auprès des prestataires'
+                },
+                                {
+                    element: document.querySelector('a[href="boutique.html"].nav-link'),
+                    title: 'Boutique',
+                    intro: 'Ici, nous avons la boutique'
+                },
+                                {
+                    element: document.querySelector('a[href="conseil.html"].nav-link'),
+                    title: 'Commandes',
+                    intro: 'Ici, nous avons les conseils'
+                },
+                                {
+                    element: document.querySelector('a[href="commandes.html"].nav-link'),
+                    title: 'Conseils',
+                    intro: 'Ici, nous avons toutes les commandes passés'
+                },
+                                {
+                    element: document.querySelector('a[href="panier.html"].nav-link'),
+                    title: 'Panier',
+                    intro: 'Ici, nous avons le panier'
+                },
+                                {
+                    element: document.querySelector('a[href="contact.html"].nav-link'),
+                    title: 'Contact',
+                    intro: 'Ici, nous avons la messagerie pour contacter Silver Happy'
+                },
+                                {
+                    element: document.querySelector('a[href="profil.html"].nav-link'),
+                    title: 'Profil',
+                    intro: 'Ici, vous pourrez consultez vos données personnelles'
+                },
+            ],
+            dontShowAgain: true,
+            })
+            .start();
+        }, 500);
+    </script>
+</html>

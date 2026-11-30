@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+        <main class="contenu-principal">
+
+            <div class="banniere-boutique">
+                <h1 data-i18n="shop.title">Boutique SilverHappy</h1>
+                <p data-i18n="shop.subtitle">Découvrez nos produits et articles adaptés aux seniors</p>
+            </div>
+
+            <div class="section-filtres">
+                <div class="filtres">
+                    <button class="filtre actif" data-categorie="tous" data-i18n="shop.filters.all">Tous les produits</button>
+                    <button class="filtre" data-categorie="meuble" data-i18n="shop.filters.furniture">Meuble & Déco</button>
+                    <button class="filtre" data-categorie="mode" data-i18n="shop.filters.fashion">Mode & Accessoires</button>
+                    <button class="filtre" data-categorie="gastronomie" data-i18n="shop.filters.gastronomy">Gastronomie</button>
+                    <button class="filtre" data-categorie="sante" data-i18n="shop.filters.health">Bien-être & Santé</button>
+                </div>
+
+                <div class="barre-recherche">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="recherche-produit" class="input-recherche">
+                </div>
+            </div>
+
+            <div class="grille-produits"></div>
+
+        </main>
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/boutique.js"></script>
+
+</body>
+</html>

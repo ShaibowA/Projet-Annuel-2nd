@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Factures - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+
+        <main class="contenu-principal">
+
+            <div class="bienvenue">
+                <h1 data-i18n="invoices.title">Mes Factures</h1>
+                <p data-i18n="invoices.subtitle">Consultez l'historique de vos factures</p>
+            </div>
+
+            <section class="onglets-factures">
+                <div class="onglets-header">
+                    <button class="onglet active" data-onglet="prestations">
+                        <i class="fas fa-file-invoice"></i> <span data-i18n="invoices.tabs.services">Factures Prestations</span>
+                    </button>
+                    <button class="onglet" data-onglet="abonnements">
+                        <i class="fas fa-credit-card"></i> <span data-i18n="invoices.tabs.subscriptions">Factures Abonnements</span>
+                    </button>
+                </div>
+
+                <div class="onglet-contenu active" id="prestations">
+                    <div class="liste-reservations" id="liste-factures">
+                        <div class="message-vide">
+                            <i class="fas fa-file-invoice-dollar" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                            <p data-i18n="invoices.noInvoices">Aucune facture trouvée</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="onglet-contenu" id="abonnements">
+                    <div class="liste-reservations" id="liste-factures-abonnement">
+                        <div class="message-vide">
+                            <i class="fas fa-credit-card" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                            <p data-i18n="invoices.noSubscriptionInvoices">Aucune facture d'abonnement</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/mes-factures.js"></script>
+
+</body>
+
+</html>

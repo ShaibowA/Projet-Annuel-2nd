@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy — Devis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/admin.css" rel="stylesheet">
+</head>
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Devis</div>
+                <div class="barre-sous-titre">Gestion des devis Silver Happy</div>
+            </div>
+        </div>
+
+        <div class="contenu">
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone bleu"><i class="bi bi-file-earmark-text"></i></div><div><div class="stat-valeur" id="stat-total">—</div><div class="stat-libelle">Total devis</div></div></div></div>
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone vert"><i class="bi bi-check-circle"></i></div><div><div class="stat-valeur" id="stat-acceptes">—</div><div class="stat-libelle">Acceptés</div></div></div></div>
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone orange"><i class="bi bi-clock"></i></div><div><div class="stat-valeur" id="stat-attente">—</div><div class="stat-libelle">En attente</div></div></div></div>
+                <div class="col-6 col-xl-3"><div class="stat"><div class="stat-icone rouge"><i class="bi bi-x-circle"></i></div><div><div class="stat-valeur" id="stat-refuses">—</div><div class="stat-libelle">Refusés</div></div></div></div>
+            </div>
+
+            <div class="carte mb-4">
+                <div class="carte-entete">
+                    <span class="carte-titre">Liste des devis</span>
+                    <div class="d-flex gap-2 align-items-center">
+                        <div class="recherche"><i class="bi bi-search"></i><input type="text" id="recherche" placeholder="Rechercher..."></div>
+                        <button class="btn btn-warning btn-sm" onclick="ouvrirModal()"><i class="bi bi-plus-lg"></i> Nouveau devis</button>
+                    </div>
+                </div>
+
+                <div class="p-3">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>N° Devis</th>
+                                    <th>Date</th>
+                                    <th>Client</th>
+                                    <th>Montant</th>
+                                    <th>Validité (jours)</th>
+                                    <th>Statut</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="liste-devis"></tbody>
+                        </table>
+                    </div>
+                    <div id="vide" class="vide" style="display:none">
+                        <i class="bi bi-file-earmark-text"></i><p>Aucun devis trouvé</p>
+                    </div>
+                </div>
+
+                <div class="px-4 py-2" style="border-top:1px solid var(--bordure);font-size:12px;color:var(--texte-discret)">
+                    <span id="compteur">—</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalDevis" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitre">Nouveau devis</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="devis-id">
+
+                    <div class="mb-3">
+                        <label class="form-label">Montant (€)</label>
+                        <input type="number" class="form-control" id="devis-montant" step="0.01" min="0">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Statut</label>
+                        <select class="form-select" id="devis-statut">
+                            <option value="en_attente">En attente</option>
+                            <option value="accepte">Accepté</option>
+                            <option value="refuse">Refusé</option>
+                            <option value="annule">Annulé</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Validité (jours)</label>
+                        <input type="number" class="form-control" id="devis-validite" min="1" value="30">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-control" id="devis-description" rows="4"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-warning" onclick="sauvegarder()">Sauvegarder</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/devis.js"></script>
+</body>
+</html>

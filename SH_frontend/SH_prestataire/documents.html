@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-prestataire"></div>
+
+    <div class="dashboard-container">
+        <main class="contenu-principal">
+            <div class="page-header">
+                <h1>Mes documents</h1>
+                <p>Gérez les documents demandés par l'administration</p>
+            </div>
+
+            <section class="stats-grid" style="grid-template-columns: repeat(3, 1fr); gap: 20px;">
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-clock"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-en-attente">0</h3>
+                        <p>En attente</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-valide">0</h3>
+                        <p>Validés</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-file-upload"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-recu">0</h3>
+                        <p>Reçus</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="documents-section">
+                <div id="liste-documents">
+                    <p style="text-align:center;padding:30px;color:#666;">Chargement...</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/documents.js"></script>
+</body>
+
+</html>

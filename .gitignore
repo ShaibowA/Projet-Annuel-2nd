@@ -1,0 +1,5 @@
+.env
+SH_Backend/.env
+SH_Backend/server
+SH_Backend/uploads/
+SH_Backend/SH_Backend

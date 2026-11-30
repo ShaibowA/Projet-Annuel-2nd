@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - SilverHappy</title>
+    <link rel="stylesheet" href="assets/style.css">
+
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <main>
+
+        <section class="banniere">
+            <img src="assets/img/banniere-generale.png" alt="Bannière SilverHappy">
+            <div class="contenu-banniere">
+                <h1>Bienvenue sur SilverHappy</h1>
+                <p>La plateforme dédiée aux seniors pour profiter pleinement de la vie</p>
+
+                <div class="boutons">
+                    <a href="register.html" class="bouton bleu">Créer un compte</a>
+                    <a href="services.html" class="bouton blanc">Découvrir nos services</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="liste-services">
+            <div class="zone">
+                <h2>Nos services</h2>
+                <p class="texte-intro">Découvrez tout ce que SilverHappy peut vous offrir</p>
+
+                <div class="grille">
+
+                    
+                    <div class="carte">
+                        <h3>Événements</h3>
+                        <p>Participez à des activités et rencontrez d'autres seniors</p>
+                        <a href="evenements.html" class="lien">En savoir plus</a>
+                    </div>
+
+                    <div class="carte">
+                        <h3>Planifie ton service</h3>
+                        <p>Réservez des services adaptés à vos besoins</p>
+                        <a href="services.html" class="lien">En savoir plus</a>
+                    </div>
+
+                    <div class="carte">
+                        <h3>Conseils</h3>
+                        <p>Des conseils pour améliorer votre quotidien</p>
+                        <a href="conseils.html" class="lien">En savoir plus</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fonctionnement">
+            <div class="zone">
+                <h2>Comment ça marche ?</h2>
+
+                <div class="etapes">
+                    <div class="etape">
+                        <div class="numero">1</div>
+                        <h3>Créez votre compte</h3>
+                        <p>Inscription gratuite en quelques minutes</p>
+                    </div>
+
+                    <div class="etape">
+                        <div class="numero">2</div>
+                        <h3>Explorez nos services</h3>
+                        <p>Découvrez événements, services et conseils</p>
+                    </div>
+
+                    <div class="etape">
+                        <div class="numero">3</div>
+                        <h3>Réservez en un clic</h3>
+                        <p>Profitez de nos services en toute simplicité</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="offres-abonnement">
+            <div class="zone">
+                <h2>Abonnez-vous à SilverHappy</h2>
+                <p class="texte-intro">Accédez à tous nos services avec un abonnement adapté à vos besoins</p>
+
+                <div class="grille-offres">
+
+                    <div class="carte-abonnement">
+                        <h3>Mensuel</h3>
+                        <p class="prix-abonnement">4 €</p>
+                        <p class="periodicite">par mois</p>
+                        <ul class="avantages-abonnement">
+                            <li>✓ Accès illimité aux services</li>
+                            <li>✓ Réservations de prestations</li>
+                            <li>✓ Devis et factures</li>
+                            <li>✓ Planning personnalisé</li>
+                        </ul>
+                        <a href="#" class="bouton bleu bouton-abonnement" onclick="redirigerAbonnement(event)">Souscrire</a>
+                    </div>
+
+                    <div class="carte-abonnement">
+                        <div class="badge badge-economie">Économisez 12€/an</div>
+                        <h3>Annuel</h3>
+                        <p class="prix-abonnement">40 €</p>
+                        <p class="periodicite">par an</p>
+                        <ul class="avantages-abonnement">
+                            <li>✓ Accès illimité aux services</li>
+                            <li>✓ Réservations de prestations</li>
+                            <li>✓ Devis et factures</li>
+                            <li>✓ Planning personnalisé</li>
+                            <li>✓ Meilleur tarif</li>
+                        </ul>
+                        <a href="#" class="bouton bleu bouton-abonnement" onclick="redirigerAbonnement(event)">Souscrire</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="avis">
+            <div class="zone">
+                <h2>Ils nous font confiance</h2>
+
+                <div class="liste-avis">
+                    <div class="bloc-avis">
+                        <p>SilverHappy m'a permis de rencontrer de nouvelles personnes et de participer à des
+                            activités enrichissantes.</p>
+                        <div class="auteur">
+                            <strong>Marie D.</strong>
+                            <span>Senior, 68 ans</span>
+                        </div>
+                    </div>
+
+                    <div class="bloc-avis">
+                        <p>Grâce aux services proposés, je peux profiter pleinement de ma retraite sans me
+                            soucier des petits tracas du quotidien.</p>
+                        <div class="auteur">
+                            <strong>Jean P.</strong>
+                            <span>Senior, 72 ans</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="inscription">
+            <div class="zone">
+                <h2>Prêt à commencer ?</h2>
+                <p>Rejoignez dès maintenant la communauté SilverHappy</p>
+                <a href="register.html" class="bouton grand">Créer mon compte gratuitement</a>
+            </div>
+        </section>
+
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/includes.js"></script>
+
+</body>
+</html>

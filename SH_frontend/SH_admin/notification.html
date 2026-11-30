@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Happy – Notifications</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="../assets/admin.css" rel="stylesheet">
+</head>
+<body>
+    <div id="menu"></div>
+    <div class="page">
+        <div class="barre-haut">
+            <div>
+                <div class="barre-titre">Notifications Admin</div>
+                <div class="barre-sous-titre">Gestion des alertes Push</div>
+            </div>
+        </div>
+
+        <div class="contenu">
+
+            <div class="row g-3 mb-4">
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone violet"><i class="bi bi-broadcast"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-total"></div>
+                            <div class="stat-libelle">Total Envoyées</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone jaune"><i class="bi bi-people-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-seniors"></div>
+                            <div class="stat-libelle">Vers Seniors</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone vert"><i class="bi bi-briefcase-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-prestas"></div>
+                            <div class="stat-libelle">Vers Prestas</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-xl-3">
+                    <div class="stat">
+                        <div class="stat-icone rouge"><i class="bi bi-exclamation-triangle-fill"></i></div>
+                        <div>
+                            <div class="stat-valeur" id="stat-erreurs">0</div>
+                            <div class="stat-libelle">Erreurs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carte-transparente p-4 shadow-sm">
+                <h5 class="mb-4 fw-bold text-white">
+                    <i class="bi bi-bell-fill text-danger me-2"></i> Envoyer une nouvelle alerte
+                </h5>
+
+                <form id="form-notification">
+
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold label-discret">Cible de l'envoi</label>
+                        <select class="form-select form-select-lg input-transparent" id="notif-cible" required>
+                            <option value="TOUS">Tous les adhérents (Seniors)</option>
+                            <option value="UN_SENIOR">Un senior en particulier...</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-4" id="bloc-liste-seniors" style="display: none;">
+                        <label class="form-label fw-semibold text-primary">Sélectionnez le senior</label>
+                        <select class="form-select form-select-lg input-transparent border-primary" id="notif-senior-id">
+                            <option value="">-- Chargement en cours... --</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold label-discret">Titre du message</label>
+                        <input type="text" class="form-control form-control-lg input-transparent" id="notif-titre" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold label-discret">Contenu de la notification</label>
+                        <textarea class="form-control form-control-lg input-transparent" id="notif-message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg mt-2 fw-bold" id="btn-envoyer">
+                        <i class="bi bi-send me-2"></i> Envoyer la notification
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="../js/includes.js"></script>
+    <script src="js/notification.js"></script>
+</body>
+</html>

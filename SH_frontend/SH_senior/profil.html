@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+
+        <main class="contenu-principal">
+
+            <div class="bienvenue">
+                <h1 data-i18n="profile.title">Mon Profil</h1>
+                <p data-i18n="profile.subtitle">Gérez vos informations personnelles</p>
+            </div>
+
+            <div class="profil-grid">
+
+                <div class="section-contenu profil-avatar-section">
+                    <div class="profil-avatar-container">
+                        <div class="profil-avatar-large">??</div>
+                    </div>
+                    <div class="profil-info-rapide">
+                        <h3>Non renseigné</h3>
+                        <p><i class="fas fa-envelope"></i> Non renseigné</p>
+                        <p><i class="fas fa-phone"></i> Non renseigné</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Non renseigné</p>
+                    </div>
+                </div>
+
+                <div class="section-contenu">
+                    <h2 data-i18n="profile.personalInfo">Informations personnelles</h2>
+
+                    <form class="profil-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="prenom"><i class="fas fa-user"></i> <span data-i18n="profile.firstName">Prénom</span></label>
+                                <input type="text" id="prenom" value="" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="nom"><i class="fas fa-user"></i> <span data-i18n="profile.lastName">Nom</span></label>
+                                <input type="text" id="nom" value="" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> <span data-i18n="profile.email">Email</span></label>
+                                <input type="email" id="email" value="" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="telephone"><i class="fas fa-phone"></i> <span data-i18n="profile.phone">Téléphone</span></label>
+                                <input type="tel" id="telephone" value="" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date-naissance"><i class="fas fa-calendar"></i> <span data-i18n="profile.birthDate">Date de naissance</span></label>
+                            <input type="date" id="date-naissance" value="" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="adresse"><i class="fas fa-map-marker-alt"></i> <span data-i18n="profile.address">Adresse</span></label>
+                            <input type="text" id="adresse" value="" class="form-input">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="code-postal"><i class="fas fa-map-pin"></i> <span data-i18n="profile.postalCode">Code postal</span></label>
+                                <input type="text" id="code-postal" value="" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="ville"><i class="fas fa-city"></i> <span data-i18n="profile.city">Ville</span></label>
+                                <input type="text" id="ville" value="" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-sauvegarder">
+                                <i class="fas fa-save"></i> <span data-i18n="profile.saveChanges">Enregistrer les modifications</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+            <section class="section-abonnement-profil">
+                <div class="carte-abonnement-profil">
+                    <div class="carte-header-abonnement-profil">
+                        <h2><i class="fas fa-crown"></i> <span data-i18n="profile.subscription.title">Mon abonnement</span></h2>
+                    </div>
+                    <div class="carte-body-abonnement-profil" id="abonnement-profil-info">
+                        <div class="message-chargement-profil">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <p data-i18n="profile.subscription.loading">Chargement...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/profil.js"></script>
+
+</body>
+
+</html>

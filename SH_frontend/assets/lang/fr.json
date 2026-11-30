@@ -1,0 +1,594 @@
+{
+  "header": {
+    "logout": "Déconnexion",
+    "myAccount": "Mon compte"
+  },
+  "navigation": {
+    "mySpace": "Espace",
+    "myReservations": "Réservations",
+    "myQuotes": "Devis",
+    "myInvoices": "Factures",
+    "planning": "Planning",
+    "myPlanning": "Mon Planning",
+    "events": "Événements",
+    "book": "Réserver",
+    "shop": "Boutique",
+    "advice": "Conseils",
+    "orders": "Commandes",
+    "cart": "Panier",
+    "profile": "Profil",
+    "contact": "Contact"
+  },
+  "dashboard": {
+    "hello": "Bonjour",
+    "welcome": "Bienvenue sur votre espace personnel",
+    "upcomingReservations": "Réservations à venir",
+    "registeredEvents": "Événements inscrits",
+    "ordersInProgress": "Commandes en cours",
+    "subscription": "Abonnement",
+    "myReservations": "Mes prochaines réservations",
+    "upcomingEvents": "Mes prochains événements",
+    "seeAll": "Voir toutes mes réservations",
+    "discoverMoreEvents": "Découvrir plus d'événements",
+    "noReservations": "Aucune réservation prévue pour le moment",
+    "confirmed": "Confirmée",
+    "toConfirm": "À confirmer",
+    "service": "Prestation",
+    "registered": "Inscrit",
+    "serviceType": "Type de service",
+    "date": "Date",
+    "time": "Heure",
+    "location": "Lieu",
+    "provider": "Prestataire",
+    "status": "Statut",
+    "price": "Prix",
+    "actions": "Actions",
+    "cancel": "Annuler",
+    "reschedule": "Reprogrammer",
+    "stats": {
+      "activeReservations": "Réservations actives",
+      "completedServices": "Services terminés",
+      "upcomingEvents": "Événements à venir",
+      "cartItems": "Articles au panier"
+    },
+    "quickActions": {
+      "title": "Actions rapides",
+      "bookService": "Réserver un service",
+      "viewPlanning": "Voir le planning",
+      "browseShop": "Parcourir la boutique",
+      "viewEvents": "Voir les événements"
+    }
+  },
+  "profile": {
+    "title": "Mon Profil",
+    "subtitle": "Gérez vos informations personnelles",
+    "personalInfo": "Informations personnelles",
+    "lastName": "Nom",
+    "firstName": "Prénom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "city": "Ville",
+    "postalCode": "Code postal",
+    "country": "Pays",
+    "birthDate": "Date de naissance",
+    "emergencyContact": "Contact d'urgence",
+    "emergencyContactName": "Nom du contact d'urgence",
+    "emergencyContactPhone": "Téléphone du contact d'urgence",
+    "preferences": "Préférences",
+    "notifications": "Notifications",
+    "receiveEmailNotifications": "Recevoir les notifications par email",
+    "receiveSmsNotifications": "Recevoir les notifications par SMS",
+    "language": "Langue",
+    "accessibility": "Accessibilité",
+    "reducedMobility": "Mobilité réduite",
+    "specificNeeds": "Besoins spécifiques",
+    "saveChanges": "Enregistrer les modifications",
+    "cancel": "Annuler",
+    "notProvided": "Non renseigné",
+    "subscription": {
+      "title": "Mon abonnement",
+      "loading": "Chargement...",
+      "noSubscription": "Aucun abonnement",
+      "noSubscriptionDesc": "Vous n'avez pas encore d'abonnement actif",
+      "subscribeNow": "Souscrire maintenant",
+      "type": "Type",
+      "amount": "Montant",
+      "startDate": "Date de début",
+      "endDate": "Date de fin",
+      "status": "Statut",
+      "statusActive": "Actif",
+      "statusPending": "En attente de paiement",
+      "statusExpired": "Expiré",
+      "cancellationScheduled": "Résiliation programmée",
+      "cancellationScheduledDesc": "Votre abonnement reste actif jusqu'au",
+      "cancellationDate": "Date de résiliation",
+      "cancelSubscription": "Résilier mon abonnement",
+      "confirmCancel": "Êtes-vous sûr de vouloir résilier votre abonnement ? Vous conserverez l'accès jusqu'à la date de fin.",
+      "cancellationSuccess": "Résiliation programmée avec succès",
+      "cancellationError": "Erreur lors de la résiliation",
+      "noActiveToCancel": "Aucun abonnement actif à résilier",
+      "renewSubscription": "Renouveler mon abonnement"
+    }
+  },
+  "reservations": {
+    "title": "Mes Réservations",
+    "subtitle": "Gérez toutes vos réservations de services",
+    "total": "Total",
+    "upcoming": "À venir",
+    "completed": "Terminées",
+    "cancelled": "Annulées",
+    "all": "Toutes",
+    "pending": "En attente",
+    "confirmed": "Confirmées",
+    "listTitle": "Liste de vos réservations",
+    "noReservations": "Aucune réservation trouvée.",
+    "details": "Détails",
+    "cancel": "Annuler",
+    "rate": "Noter",
+    "accept": "Accepter",
+    "refuse": "Refuser",
+    "status": {
+      "confirmed": "Confirmée",
+      "cancelled": "Annulée",
+      "refused": "Refusée",
+      "proposed": "Date proposée",
+      "completed": "Terminée",
+      "pending": "En attente"
+    },
+    "evaluation": {
+      "title": "Évaluer la prestation",
+      "yourRating": "Votre note :",
+      "commentOptional": "Commentaire (optionnel)",
+      "cancel": "Annuler",
+      "submit": "Soumettre",
+      "alreadyRated": "✓ Déjà évalué",
+      "commentHidden": "Commentaire masqué par modération",
+      "pleaseSelectRating": "Veuillez sélectionner une note !",
+      "noInterventionSelected": "Erreur : aucune intervention sélectionnée",
+      "saveError": "Erreur lors de l'enregistrement de l'évaluation",
+      "thankYou": "Merci pour votre évaluation !"
+    },
+    "confirm": {
+      "cancelReservation": "Voulez-vous annuler cette réservation ?",
+      "reservationConfirmed": "Réservation confirmée !",
+      "cancellationError": "Erreur lors de l'annulation"
+    },
+    "fallback": {
+      "service": "Prestation",
+      "provider": "Prestataire"
+    }
+  },
+  "quotes": {
+    "title": "Mes Devis",
+    "subtitle": "Consultez et gérez vos devis reçus",
+    "all": "Tous",
+    "pending": "En attente",
+    "accepted": "Acceptés",
+    "refused": "Refusés",
+    "cancelled": "Annulés",
+    "noQuotes": "Aucun devis trouvé",
+    "quote": "Devis",
+    "status": {
+      "pending": "En attente",
+      "accepted": "Accepté",
+      "refused": "Refusé",
+      "cancelled": "Annulé"
+    },
+    "labels": {
+      "provider": "Prestataire:",
+      "createdOn": "Créé le:",
+      "scheduledFor": "Intervention prévue:",
+      "amount": "Montant:",
+      "validity": "Validité:",
+      "description": "Description:",
+      "days": "jours"
+    },
+    "actions": {
+      "accept": "Accepter",
+      "refuse": "Refuser",
+      "downloadPDF": "Télécharger PDF"
+    },
+    "fallback": {
+      "noDescription": "Aucune description"
+    },
+    "alerts": {
+      "accessDenied": "Accès refusé",
+      "serverError": "Erreur serveur, réessayez",
+      "confirmAccept": "Voulez-vous vraiment accepter ce devis ?",
+      "acceptSuccess": "Devis accepté avec succès !",
+      "acceptError": "Erreur lors de l'acceptation du devis",
+      "confirmRefuse": "Voulez-vous vraiment refuser ce devis ?",
+      "refuseSuccess": "Devis refusé",
+      "refuseError": "Erreur lors du refus du devis",
+      "pdfError": "Erreur lors de la génération du PDF"
+    }
+  },
+  "invoices": {
+    "title": "Mes Factures",
+    "subtitle": "Consultez l'historique de vos factures",
+    "noInvoices": "Aucune facture trouvée",
+    "noSubscriptionInvoices": "Aucune facture d'abonnement",
+    "invoice": "Facture",
+    "date": "Date:",
+    "amount": "Montant:",
+    "reservationNumber": "N° Réservation:",
+    "service": "Prestation:",
+    "provider": "Prestataire:",
+    "paymentMethod": "Mode de paiement:",
+    "subscriptionType": "Type:",
+    "downloadPDF": "Télécharger PDF",
+    "tabs": {
+      "services": "Factures Prestations",
+      "subscriptions": "Factures Abonnements"
+    },
+    "status": {
+      "unpaid": "Impayé",
+      "paid": "Payé",
+      "cancelled": "Annulé"
+    },
+    "alerts": {
+      "accessDenied": "Accès refusé",
+      "serverError": "Erreur serveur, réessayez",
+      "pdfError": "Erreur lors de la génération du PDF",
+      "pdfDownloadError": "Erreur lors du téléchargement du PDF"
+    }
+  },
+  "orders": {
+    "title": "Mes Commandes",
+    "subtitle": "Suivez vos commandes de la boutique SilverHappy",
+    "stats": {
+      "total": "Total",
+      "inProgress": "En cours",
+      "delivered": "Livrées",
+      "totalSpent": "Total dépensé"
+    },
+    "filters": {
+      "all": "Toutes",
+      "inProgress": "En cours",
+      "delivered": "Livrées"
+    },
+    "historyTitle": "Historique des commandes",
+    "table": {
+      "orderNumber": "N° Commande",
+      "products": "Produits",
+      "date": "Date",
+      "amount": "Montant",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "status": {
+      "pending": "En attente",
+      "paid": "Payée",
+      "delivered": "Livrée",
+      "cancelled": "Annulée"
+    },
+    "actions": {
+      "details": "Détails",
+      "track": "Suivre",
+      "review": "Avis"
+    },
+    "noOrders": "Aucune commande pour le moment",
+    "continueShopping": "Continuer mes achats"
+  },
+  "planning": {
+    "title": "Planning des Services",
+    "myPlanning": "Mon Planning",
+    "filterByService": "Filtrer par service",
+    "filterByProvider": "Filtrer par prestataire",
+    "chooseSlot": "Choisir un créneau",
+    "loadingService": "Chargement de la prestation...",
+    "noDuration": "Sans durée fixe",
+    "minutes": "min",
+    "myReservation": "Ma réservation",
+    "unavailable": "Indisponible",
+    "alerts": {
+      "pastDate": "Impossible de réserver une date passée",
+      "slotTaken": "Ce créneau est déjà occupé",
+      "requestSent": "Votre demande a été envoyée au prestataire !"
+    },
+    "confirm": {
+      "requestSlot": "Demander une réservation le {date} à {time} ?",
+      "bookSlot": "Réserver le {date} de {start} à {end} ?"
+    }
+  },
+  "myPlanning": {
+    "title": "Mon Planning",
+    "subtitle": "Vos réservations confirmées",
+    "reservation": "Réservation",
+    "popup": {
+      "time": "Horaire :",
+      "location": "Lieu :",
+      "provider": "Prestataire :"
+    },
+    "locations": {
+      "domicile": "À domicile",
+      "paris_11": "Paris 11ème",
+      "paris_13": "Paris 13ème",
+      "paris_17": "Paris 17ème",
+      "paris_18": "Paris 18ème",
+      "montreuil": "Montreuil",
+      "creteil": "Créteil",
+      "fontainebleau": "Fontainebleau",
+      "creil": "Creil",
+      "rouen": "Rouen"
+    }
+  },
+  "book": {
+    "title": "Réserver un Service",
+    "subtitle": "Choisissez le service dont vous avez besoin",
+    "searchPlaceholder": "Rechercher un service...",
+    "allCategories": "Toutes les catégories",
+    "categories": {
+      "domicile": "Aide à domicile",
+      "sante": "Santé & Bien-être",
+      "entretien": "Entretien & Jardinage",
+      "transport": "Transport",
+      "numerique": "Assistance numérique",
+      "loisirs": "Loisirs & Culture"
+    },
+    "noService": "Aucun service trouvé",
+    "duration": {
+      "variable": "Variable",
+      "minutes": "min"
+    },
+    "price": {
+      "onQuote": "Sur devis"
+    },
+    "bookButton": "Réserver",
+    "new": "Nouveau",
+    "review": "avis",
+    "reviews": "avis",
+    "noDescription": "Aucune description"
+  },
+  "events": {
+    "title": "Mes Événements",
+    "subtitle": "Découvrez et gérez vos événements inscrits",
+    "stats": {
+      "total": "Total événements",
+      "upcoming": "À venir",
+      "completed": "Terminés",
+      "myRegistrations": "Mes inscriptions"
+    },
+    "filters": {
+      "all": "Tous",
+      "upcoming": "À venir",
+      "registered": "Inscrits",
+      "completed": "Terminés"
+    },
+    "listTitle": "Mes événements",
+    "status": {
+      "notRegistered": "Non inscrit",
+      "registered": "Inscrit",
+      "completed": "Terminé"
+    },
+    "labels": {
+      "places": "places",
+      "review": "Avis",
+      "unregister": "Désinscrire",
+      "register": "S'inscrire"
+    },
+    "discoverMore": "Découvrir plus d'événements",
+    "confirm": {
+      "leave": "Voulez-vous quitter cet événement ?"
+    },
+    "alerts": {
+      "registerSuccess": "Inscription réussie !",
+      "registerError": "Erreur lors de l'inscription.",
+      "unregisterSuccess": "Désinscription réussie !"
+    }
+  },
+  "shop": {
+    "title": "Boutique SilverHappy",
+    "subtitle": "Découvrez nos produits et articles adaptés aux seniors",
+    "filters": {
+      "all": "Tous les produits",
+      "furniture": "Meuble & Déco",
+      "fashion": "Mode & Accessoires",
+      "gastronomy": "Gastronomie",
+      "health": "Bien-être & Santé"
+    },
+    "searchPlaceholder": "Rechercher un produit...",
+    "stock": {
+      "inStock": "En stock",
+      "lowStock": "Stock faible",
+      "outOfStock": "Rupture"
+    },
+    "priceUnavailable": "Prix non disponible",
+    "noDescription": "Aucune description disponible.",
+    "noProducts": "Aucun produit trouvé",
+    "addToCart": "Ajouter au panier",
+    "alerts": {
+      "insufficientStock": "Stock insuffisant ! Il ne reste que",
+      "insufficientStockShort": "Stock insuffisant !",
+      "items": "article(s)."
+    },
+    "sidebar": {
+      "empty": "Votre panier est vide"
+    }
+  },
+  "cart": {
+    "title": "Mon Panier",
+    "subtitle": "Vérifiez vos articles avant de finaliser votre commande SilverHappy.",
+    "empty": {
+      "title": "Votre panier est vide",
+      "message": "Découvrez nos services et produits dans la boutique.",
+      "button": "Continuer mes achats"
+    },
+    "table": {
+      "product": "Produit",
+      "unitPrice": "Prix unitaire",
+      "quantity": "Quantité",
+      "total": "Total"
+    },
+    "backToShop": "Retour à la boutique",
+    "summary": {
+      "title": "Total de la commande",
+      "totalTTC": "Total TTC :",
+      "checkout": "Procéder au paiement"
+    },
+    "confirm": {
+      "removeItem": "Retirer cet article du panier ?"
+    },
+    "alerts": {
+      "emptyCart": "Votre panier est vide !",
+      "paymentError": "Erreur lors du paiement",
+      "serviceUnavailable": "Impossible de joindre le service de paiement."
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "close": "Fermer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "yes": "Oui",
+    "no": "Non",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "seeMore": "Voir plus",
+    "seeLess": "Voir moins",
+    "on": "Le",
+    "location": "Paris et alentours"
+  },
+  "empty": {
+    "noResults": "Aucun résultat trouvé",
+    "noReservations": "Aucune réservation",
+    "noQuotes": "Aucun devis",
+    "noInvoices": "Aucune facture",
+    "noEvents": "Aucun événement",
+    "noProducts": "Aucun produit trouvé",
+    "emptyCart": "Votre panier est vide"
+  },
+  "alerts": {
+    "profileUpdated": "Profil mis à jour avec succès !",
+    "profileUpdateError": "Erreur lors de la mise à jour du profil",
+    "reservationCancelled": "Réservation annulée",
+    "reservationCancelError": "Erreur lors de l'annulation",
+    "addedToCart": "Produit ajouté au panier",
+    "removedFromCart": "Produit retiré du panier",
+    "orderPlaced": "Commande passée avec succès",
+    "orderError": "Erreur lors de la commande",
+    "sessionExpired": "Session expirée, veuillez vous reconnecter",
+    "confirmCancel": "Êtes-vous sûr de vouloir annuler ?",
+    "confirmDelete": "Êtes-vous sûr de vouloir supprimer ?",
+    "unsavedChanges": "Vous avez des modifications non enregistrées"
+  },
+  "placeholders": {
+    "searchServices": "Rechercher un service...",
+    "searchProducts": "Rechercher un produit...",
+    "searchEvents": "Rechercher un événement...",
+    "enterLastName": "Entrez votre nom",
+    "enterFirstName": "Entrez votre prénom",
+    "enterEmail": "Entrez votre email",
+    "enterPhone": "Entrez votre téléphone",
+    "enterAddress": "Entrez votre adresse",
+    "enterCity": "Entrez votre ville",
+    "enterPostalCode": "Entrez votre code postal",
+    "selectCountry": "Sélectionnez un pays",
+    "enterSpecificNeeds": "Décrivez vos besoins spécifiques"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Envoyez un message à l'équipe Silver Happy",
+    "myMessages": "Mes messages",
+    "newButton": "Nouveau",
+    "newMessage": "Nouveau message",
+    "selectConversation": "Sélectionnez une conversation ou créez-en une nouvelle",
+    "noConversations": "Aucune conversation",
+    "messagePlaceholder": "Votre message...",
+    "you": "Vous",
+    "silverHappy": "Silver Happy",
+    "modal": {
+      "title": "Nouveau message",
+      "subjectPlaceholder": "Sujet de votre message *",
+      "messagePlaceholder": "Votre message *",
+      "cancel": "Annuler",
+      "send": "Envoyer"
+    },
+    "alerts": {
+      "fieldsRequired": "Le sujet et le message sont obligatoires !"
+    }
+  },
+  "advicePage": {
+    "title": "Nos Conseils",
+    "subtitle": "Découvrez nos conseils et astuces pour bien vivre après 60 ans",
+    "searchPlaceholder": "Rechercher un conseil...",
+    "noDescription": "Aucune description."
+  },
+  "footer": {
+    "about": {
+      "title": "À propos",
+      "description": "SilverHappy est une plateforme dédiée aux personnes âgées de 60 ans et plus, offrant des événements, des services planifiés, et des conseils pour mieux vivre leur quotidien.",
+      "aboutUs": "Qui sommes-nous ?",
+      "ourServices": "Nos services",
+      "ourValues": "Nos valeurs",
+      "legalNotice": "Mentions légales"
+    },
+    "resources": {
+      "title": "Ressources",
+      "planService": "Planifie ton service",
+      "advice": "Conseils",
+      "help": "Aide & Support",
+      "faq": "Questions fréquentes",
+      "tutorials": "Tutoriels",
+      "blog": "Blog"
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "Email",
+      "phone": "Téléphone",
+      "address": "Adresse"
+    },
+    "followUs": "Suivez-nous",
+    "copyright": "© 2025 SilverHappy. Tous droits réservés."
+  },
+  "subscriptionPage": {
+    "title": "Mon abonnement",
+    "subtitle": "Gérez votre abonnement SilverHappy",
+    "currentSubscription": "Abonnement actuel",
+    "loading": "Chargement...",
+    "availableOffers": "Offres d'abonnement disponibles",
+    "noSubscription": "Aucun abonnement actif",
+    "type": "Type",
+    "amount": "Montant",
+    "status": "Statut",
+    "startDate": "Début",
+    "endDate": "Fin",
+    "active": "✓ Actif",
+    "pending": "En attente",
+    "monthly": "Mensuel",
+    "yearly": "Annuel",
+    "perMonth": "par mois",
+    "perYear": "par an",
+    "saveBadge": "Économisez 12€/an",
+    "subscribe": "Souscrire",
+    "benefits": {
+      "unlimitedAccess": "Accès illimité aux services",
+      "bookings": "Réservations de prestations",
+      "quotesInvoices": "Devis et factures",
+      "personalPlanning": "Planning personnalisé",
+      "bestPrice": "Meilleur tarif"
+    },
+    "confirmSubscribe": "Souscrire à l'abonnement {type} pour {amount} € ?",
+    "paymentCanceled": "Paiement annulé",
+    "sessionError": "Erreur lors de la création de la session de paiement",
+    "error": "Erreur : ",
+    "activationSuccess": "Abonnement activé avec succès !",
+    "activationError": "Erreur activation : "
+  },
+  "subscriptionRequired": {
+    "title": "Abonnement requis",
+    "message": "Pour accéder à nos services de réservation, devis et plannings, vous devez souscrire à un abonnement SilverHappy.",
+    "discoverOffers": "Découvrir nos offres",
+    "backHome": "Retour à l'accueil"
+  }
+}

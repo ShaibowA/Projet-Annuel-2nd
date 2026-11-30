@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+        <main class="contenu-principal">
+
+            <div class="bienvenue">
+                <h1 data-i18n="contact.title">Contactez-nous</h1>
+                <p data-i18n="contact.subtitle">Envoyez un message à l'équipe Silver Happy ou à un prestataire</p>
+            </div>
+
+            <div class="conteneur-contact">
+
+                <div class="liste-conversations">
+                    <div class="liste-conversations-header">
+                        <h2 data-i18n="contact.myMessages">Mes messages</h2>
+                        <button class="btn-nouvelle" onclick="ouvrirModal()">
+                            <i class="fas fa-plus"></i> <span data-i18n="contact.newButton">Nouveau</span>
+                        </button>
+                    </div>
+                    <div id="liste-conversations"></div>
+                </div>
+
+                <div class="zone-chat" id="zone-chat">
+                    <div class="vide-chat">
+                        <i class="fas fa-comments"></i>
+                        <p data-i18n="contact.selectConversation">Sélectionnez une conversation ou créez-en une nouvelle</p>
+                        <button class="btn-nouvelle" onclick="ouvrirModal()">
+                            <i class="fas fa-plus"></i> <span data-i18n="contact.newMessage">Nouveau message</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <div class="overlay" id="overlay" onclick="fermerModal()"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+<script src="js/includes.js"></script>
+<script src="js/contact.js"></script>
+
+</body>
+</html>

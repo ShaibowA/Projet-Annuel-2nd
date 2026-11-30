@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - SilverHappy</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="header"></div>
+    
+    <main>
+        
+        <section class="banniere-boutique">
+            <img src="assets/img/banniere-generale.png" alt="Bannière SilverHappy">
+            <div class="contenu-banniere">
+                <h1>Boutique SilverHappy</h1>
+                <p>Découvrez nos produits et articles adaptés aux seniors</p>
+            </div>
+        </section>
+        
+        <section class="section-filtres">
+            <div class="zone">
+                <div class="filtres">
+                    <button class="filtre actif" data-categorie="tous">
+                        Tous les produits
+                    </button>
+                    <button class="filtre" data-categorie="meuble">
+                        Meuble & Déco
+                    </button>
+                    <button class="filtre" data-categorie="mode">
+                        Mode & Accessoires
+                    </button>
+                    <button class="filtre" data-categorie="gastronomie">
+                        Gastronomie
+                    </button>
+                    <button class="filtre" data-categorie="sante">
+                        Bien-être & Santé
+                    </button>
+                </div>
+                
+                <div class="barre-recherche">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="recherche-produit" placeholder="Rechercher un produit...">
+                </div>
+            </div>
+        </section>
+        
+        <section class="section-produits">
+            <div class="zone">
+                <div class="grille-produits">
+                    
+                    <div class="produit" data-categorie="meuble">
+                        <div class="image-produit">
+                            <div class="badge-nouveau">Nouveau</div>
+                            <i class="fas fa-couch icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Fauteuil ergonomique confort</h3>
+                            <p class="description">Fauteuil avec soutien lombaire et assise réglable</p>
+                            <div class="prix-note">
+                                <span class="prix">249,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (24)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="meuble">
+                        <div class="image-produit">
+                            <i class="fas fa-lightbulb icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Lampe de lecture LED</h3>
+                            <p class="description">Éclairage ajustable sans fatigue oculaire</p>
+                            <div class="prix-note">
+                                <span class="prix">39,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    (18)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="meuble">
+                        <div class="image-produit">
+                            <div class="badge-promo">-20%</div>
+                            <i class="fas fa-bed icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Matelas orthopédique</h3>
+                            <p class="description">Soulagement des douleurs dorsales</p>
+                            <div class="prix-note">
+                                <span class="prix-barre">599,99 €</span>
+                                <span class="prix">479,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (42)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="mode">
+                        <div class="image-produit">
+                            <i class="fas fa-shirt icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Chemise confort stretch</h3>
+                            <p class="description">Tissu respirant et facile d'entretien</p>
+                            <div class="prix-note">
+                                <span class="prix">45,00 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    (15)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="mode">
+                        <div class="image-produit">
+                            <i class="fas fa-shoe-prints icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Chaussures orthopédiques</h3>
+                            <p class="description">Semelles ergonomiques et amorti renforcé</p>
+                            <div class="prix-note">
+                                <span class="prix">89,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (31)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="mode">
+                        <div class="image-produit">
+                            <div class="badge-nouveau">Nouveau</div>
+                            <i class="fas fa-vest icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Veste polaire légère</h3>
+                            <p class="description">Chaude et confortable pour toutes saisons</p>
+                            <div class="prix-note">
+                                <span class="prix">59,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    (12)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="gastronomie">
+                        <div class="image-produit">
+                            <i class="fas fa-jar icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Coffret miels artisanaux</h3>
+                            <p class="description">Sélection de 3 miels de terroir français</p>
+                            <div class="prix-note">
+                                <span class="prix">24,90 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (28)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="gastronomie">
+                        <div class="image-produit">
+                            <i class="fas fa-mug-hot icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Assortiment tisanes bio</h3>
+                            <p class="description">10 variétés de tisanes biologiques</p>
+                            <div class="prix-note">
+                                <span class="prix">19,90 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (35)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="gastronomie">
+                        <div class="image-produit">
+                            <div class="badge-promo">-15%</div>
+                            <i class="fas fa-cheese icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Plateau fromages fermiers</h3>
+                            <p class="description">Sélection de 5 fromages artisanaux</p>
+                            <div class="prix-note">
+                                <span class="prix-barre">35,00 €</span>
+                                <span class="prix">29,75 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    (22)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="sante">
+                        <div class="image-produit">
+                            <i class="fas fa-pills icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Pilulier semainier</h3>
+                            <p class="description">Organisation des médicaments par jour</p>
+                            <div class="prix-note">
+                                <span class="prix">12,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (47)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="sante">
+                        <div class="image-produit">
+                            <div class="badge-nouveau">Nouveau</div>
+                            <i class="fas fa-heartbeat icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Tensiomètre digital</h3>
+                            <p class="description">Mesure précise de la tension artérielle</p>
+                            <div class="prix-note">
+                                <span class="prix">49,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    (19)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="produit" data-categorie="sante">
+                        <div class="image-produit">
+                            <i class="fas fa-walking icone-produit"></i>
+                        </div>
+                        <div class="info-produit">
+                            <h3>Canne de marche réglable</h3>
+                            <p class="description">Légère en aluminium avec poignée ergonomique</p>
+                            <div class="prix-note">
+                                <span class="prix">29,99 €</span>
+                                <span class="note">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    (33)
+                                </span>
+                            </div>
+                            <button class="bouton-ajouter">
+                                <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <div id="footer"></div>
+    
+    <script src="js/includes.js"></script>
+    <script src="js/boutique.js"></script>
+    
+</body>
+</html>

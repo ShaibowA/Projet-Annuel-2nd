@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vérification Email - SilverHappy</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="header"></div>
+    
+    <main>
+        
+        <section class="page-verification">
+            <div class="conteneur-verification">
+                
+                <div class="icone-email">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                
+                <h1>Vérification de votre email</h1>
+                
+                <p class="message-principal">
+                    Nous avons envoyé un code de vérification à :
+                </p>
+                
+                <p class="email-utilisateur">
+                    <strong id="email-affiche">votre-email@exemple.com</strong>
+                </p>
+
+                <p class="instructions">
+                    Saisissez le code à 6 chiffres reçu par email pour activer votre compte.
+                </p>
+
+                <div id="message-erreur" style="display: none; background-color: #f8d7da; color: #721c24; padding: 12px; border-radius: 5px; margin-bottom: 15px;"></div>
+                <div id="message-succes" style="display: none; background-color: #d4edda; color: #155724; padding: 12px; border-radius: 5px; margin-bottom: 15px;"></div>
+
+                <form class="formulaire-code" id="form-verification">
+                    <div class="groupe-code">
+                        <input type="text" maxlength="1" class="input-code" pattern="[0-9]" id="code-0">
+                        <input type="text" maxlength="1" class="input-code" pattern="[0-9]" id="code-1">
+                        <input type="text" maxlength="1" class="input-code" pattern="[0-9]" id="code-2">
+                        <input type="text" maxlength="1" class="input-code" pattern="[0-9]" id="code-3">
+                        <input type="text" maxlength="1" class="input-code" pattern="[0-9]" id="code-4">
+                        <input type="text" maxlength="1" class="input-code" pattern="[0-9]" id="code-5">
+                    </div>
+
+                    <button type="submit" class="bouton bleu">Vérifier le code</button>
+                </form>
+                
+                <div class="renvoyer-code">
+                    <p>Vous n'avez pas reçu le code ?</p>
+                    <button class="lien-renvoyer" id="renvoyer-code">Renvoyer le code</button>
+                </div>
+                
+                <div class="aide">
+                    <p>Conseils :</p>
+                    <ul>
+                        <li>Vérifiez votre dossier spam ou courrier indésirable</li>
+                        <li>Le code est valable pendant 10 minutes</li>
+                        <li>Attendez quelques minutes si l'email tarde à arriver</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-support">
+                    <p>Besoin d'aide ? <a href="#contact-footer">Contactez notre support</a></p>
+                </div>
+                
+            </div>
+        </section>
+        
+    </main>
+    
+    <div id="footer"></div>
+    
+    <script src="js/includes.js"></script>
+    <script src="js/verification-email.js"></script>
+
+</body>
+</html>

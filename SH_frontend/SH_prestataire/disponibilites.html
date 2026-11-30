@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disponibilités - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="header-prestataire"></div>
+
+    <main class="dashboard-container">
+        <div class="page-header">
+            <h1>Gestion des disponibilités</h1>
+        </div>
+
+        <section class="formulaire-section">
+            <h2>Ajouter un créneau de disponibilité</h2>
+            <form id="form-disponibilite" class="formulaire-disponibilite">
+                <div class="form-row">
+                    <div class="champ">
+                        <label for="date-debut">Date de début *</label>
+                        <input type="datetime-local" id="date-debut" name="date_debut" required>
+                    </div>
+
+                    <div class="champ">
+                        <label for="date-fin">Date de fin *</label>
+                        <input type="datetime-local" id="date-fin" name="date_fin" required>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-plus"></i> Ajouter le créneau
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="liste-section">
+            <h2>Mes créneaux de disponibilité</h2>
+            <div id="liste-disponibilites" class="liste-disponibilites">
+                <div class="message-vide">
+                    <i class="fas fa-calendar-alt" style="font-size: 48px; color: #ccc; margin-bottom: 16px;"></i>
+                    <p>Aucun créneau de disponibilité</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/includes.js"></script>
+    <script src="js/disponibilites.js"></script>
+</body>
+</html>

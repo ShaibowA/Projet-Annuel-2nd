@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interventions - SilverHappy Prestataire</title>
+    <link rel="stylesheet" href="../assets/prestataire.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-prestataire"></div>
+
+    <div class="dashboard-container">
+        <main class="contenu-principal">
+            <div class="page-header">
+                <h1>Gestion des interventions</h1>
+            </div>
+
+            <section class="stats-grid" style="grid-template-columns: repeat(4, 1fr); gap: 20px;">
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-calendar-check"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-planifiees">0</h3>
+                        <p>Planifiées</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-confirmees">0</h3>
+                        <p>Confirmées</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-check-double"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-realisees">0</h3>
+                        <p>Réalisées</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icone"><i class="fas fa-times-circle"></i></div>
+                    <div class="stat-contenu">
+                        <h3 id="stat-annulees">0</h3>
+                        <p>Annulées</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="onglets-interventions">
+                <div class="onglets-header">
+                    <button class="onglet active" data-onglet="planifiee">
+                        <i class="fas fa-calendar-check"></i> Planifiées
+                    </button>
+                    <button class="onglet" data-onglet="confirmee">
+                        <i class="fas fa-check-circle"></i> Confirmées
+                    </button>
+                    <button class="onglet" data-onglet="realisee">
+                        <i class="fas fa-check-double"></i> Réalisées
+                    </button>
+                    <button class="onglet" data-onglet="annulee">
+                        <i class="fas fa-times-circle"></i> Annulées
+                    </button>
+                </div>
+
+                <div class="onglet-contenu active" id="planifiee">
+                    <p style="text-align:center;padding:30px;color:#666;">Chargement...</p>
+                </div>
+                <div class="onglet-contenu" id="confirmee">
+                    <p style="text-align:center;padding:30px;color:#666;">Chargement...</p>
+                </div>
+                <div class="onglet-contenu" id="realisee">
+                    <p style="text-align:center;padding:30px;color:#666;">Chargement...</p>
+                </div>
+                <div class="onglet-contenu" id="annulee">
+                    <p style="text-align:center;padding:30px;color:#666;">Chargement...</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="modal-paiement" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="modal-close" onclick="fermerModalPaiement()">&times;</span>
+            <h2>Marquer l'intervention comme réalisée</h2>
+            <p>Sélectionnez le mode de paiement utilisé :</p>
+            <form id="form-paiement" onsubmit="confirmerRealisation(event)">
+                <input type="hidden" id="intervention-id" value="">
+                <div class="form-group">
+                    <label for="mode-paiement">Mode de paiement</label>
+                    <select id="mode-paiement" name="mode_paiement" required>
+                        <option value="">-- Sélectionner --</option>
+                        <option value="especes">Espèces</option>
+                        <option value="carte">Carte bancaire</option>
+                        <option value="cheque">Chèque</option>
+                        <option value="virement">Virement</option>
+                    </select>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="fermerModalPaiement()">Annuler</button>
+                    <button type="submit" class="btn-primary">Confirmer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/verification-abonnement.js"></script>
+    <script src="js/interventions.js"></script>
+</body>
+
+</html>

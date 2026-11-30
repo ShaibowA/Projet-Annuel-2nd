@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réserver un Service - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+
+        <main class="contenu-principal">
+
+            <div class="bienvenue">
+                <h1 data-i18n="book.title">Réserver un Service</h1>
+                <p data-i18n="book.subtitle">Choisissez le service dont vous avez besoin</p>
+            </div>
+
+            <div class="recherche-services">
+                <div class="barre-recherche">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="input-recherche" id="input-recherche">
+                </div>
+                <select class="filtre-categorie" id="filtre-categorie">
+                    <option value="" data-i18n="book.allCategories">Toutes les catégories</option>
+                    <option value="domicile" data-i18n="book.categories.domicile">Aide à domicile</option>
+                    <option value="sante" data-i18n="book.categories.sante">Santé & Bien-être</option>
+                    <option value="entretien" data-i18n="book.categories.entretien">Entretien & Jardinage</option>
+                    <option value="transport" data-i18n="book.categories.transport">Transport</option>
+                    <option value="numerique" data-i18n="book.categories.numerique">Assistance numérique</option>
+                    <option value="loisirs" data-i18n="book.categories.loisirs">Loisirs & Culture</option>
+                </select>
+            </div>
+
+            <div class="grille-services">
+
+                <div class="service-card" data-categorie="domicile">
+                    <div class="service-icone aide">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="sante">
+                    <div class="service-icone sante">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="sante">
+                    <div class="service-icone sante">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="entretien">
+                    <div class="service-icone entretien">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="domicile">
+                    <div class="service-icone aide">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="numerique">
+                    <div class="service-icone numerique">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="transport">
+                    <div class="service-icone transport">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="domicile">
+                    <div class="service-icone aide">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+                <div class="service-card" data-categorie="transport">
+                    <div class="service-icone transport">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <div class="service-info">
+                        <h3>--</h3>
+                        <p>--</p>
+                        <div class="service-prix">
+                            <span class="prix">--</span>
+                        </div>
+                        <div class="service-details">
+                            <span><i class="fas fa-clock"></i> --</span>
+                            <span><i class="fas fa-star"></i> --</span>
+                        </div>
+                    </div>
+                    <button class="btn-reserver">
+                        <i class="fas fa-calendar-plus"></i> Réserver
+                    </button>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/reserver.js"></script>
+
+</body>
+
+</html>

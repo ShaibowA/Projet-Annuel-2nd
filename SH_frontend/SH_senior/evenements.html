@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Événements - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="header-senior"></div>
+    
+    <div class="conteneur-dashboard">
+        
+        <main class="contenu-principal">
+            
+            <div class="bienvenue">
+                <h1 data-i18n="events.title">Mes Événements</h1>
+                <p data-i18n="events.subtitle">Découvrez et gérez vos événements inscrits</p>
+            </div>
+            
+            <div class="stats-reservations">
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="events.stats.total">Total événements</span>
+                </div>
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="events.stats.upcoming">À venir</span>
+                </div>
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="events.stats.completed">Terminés</span>
+                </div>
+                <div class="stat-mini">
+                    <span class="chiffre">--</span>
+                    <span class="label" data-i18n="events.stats.myRegistrations">Mes inscriptions</span>
+                </div>
+            </div>
+            
+            <div class="barre-filtres">
+                <button class="filtre actif" data-filter="tous">
+                    <i class="fas fa-list"></i> <span data-i18n="events.filters.all">Tous</span>
+                </button>
+                <button class="filtre" data-filter="avenir">
+                    <i class="fas fa-calendar-check"></i> <span data-i18n="events.filters.upcoming">À venir</span>
+                </button>
+                <button class="filtre" data-filter="inscrits">
+                    <i class="fas fa-check-circle"></i> <span data-i18n="events.filters.registered">Inscrits</span>
+                </button>
+                <button class="filtre" data-filter="termines">
+                    <i class="fas fa-flag-checkered"></i> <span data-i18n="events.filters.completed">Terminés</span>
+                </button>
+            </div>
+            
+            <div class="section-contenu">
+                <h2 data-i18n="events.listTitle">Mes événements</h2>
+
+                <div class="liste-evenements-complete">
+
+                </div>
+
+                <div class="pied-section">
+                    <a href="../evenements.html" class="bouton-voir-plus">
+                        <i class="fas fa-calendar-plus"></i> <span data-i18n="events.discoverMore">Découvrir plus d'événements</span>
+                    </a>
+                </div>
+
+            </div>
+            
+        </main>
+        
+    </div>
+    
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/evenements.js"></script>
+
+</body>
+</html>

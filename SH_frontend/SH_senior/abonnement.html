@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon abonnement - SilverHappy</title>
+    <link rel="stylesheet" href="../assets/senior.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="header-senior"></div>
+
+    <div class="conteneur-dashboard">
+        <main class="contenu-principal">
+
+            <div class="page-header-senior">
+                <h1 data-i18n="subscriptionPage.title">Mon abonnement</h1>
+                <p data-i18n="subscriptionPage.subtitle">Gérez votre abonnement SilverHappy</p>
+            </div>
+
+            <section class="section-abonnement-senior">
+                <div class="carte-abonnement-senior">
+                    <div class="carte-header-senior">
+                        <h2 data-i18n="subscriptionPage.currentSubscription">Abonnement actuel</h2>
+                        <span class="badge-statut-senior">Chargement...</span>
+                    </div>
+                    <div class="carte-body-senior" id="abonnement-info">
+                        <div class="message-chargement-senior">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <p data-i18n="subscriptionPage.loading">Chargement...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-offres-senior">
+                <h2 class="titre-section-senior" data-i18n="subscriptionPage.availableOffers">Offres d'abonnement disponibles</h2>
+                <div id="offres-grid" class="grille-offres-senior">
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="footer-senior"></div>
+
+    <script src="js/includes.js"></script>
+    <script src="js/abonnement.js"></script>
+
+</body>
+</html>

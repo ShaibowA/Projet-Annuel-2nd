@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: sh_db_prod
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    expose:
+      - "5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    restart: always
+
+  backend:
+    image: ghcr.io/momogye11/sh_backend:latest
+    container_name: sh_backend_prod
+    ports:
+      - "8080:8080"
+    env_file: .env
+    depends_on:
+      - db
+    restart: always
+
+  frontend:
+    image: ghcr.io/momogye11/sh_frontend:latest
+    container_name: sh_frontend_prod
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: always
+
+volumes:
+  db_data:
